@@ -31,7 +31,7 @@ Every date offers four different boards, all open from the start. Each step intr
 | **Expert** | Combine three guests or lines. Work out which other squares they rule out. |
 
 1. On Today, tap **Easy**, **Medium**, **Hard** or **Expert**. Tomorrow’s case will open at the level you chose. After a change you can tap **Undo** above the level buttons to go straight back.
-2. For a single case, tap **Try once**, then **Play once** beside the level you want. With larger accessibility text, open **Daily level** to see both choices. Tap **Make my level** if you want to keep a change.
+2. For a single case, tap **Try once**, then **Play once** beside the level you want. With larger accessibility text, open **Daily level** to see both choices. Tap **Make my level** if you want to keep a change. In **Record** this option is called **Set as daily**.
 3. Come back to your original level at any time. It keeps its own board, time and notes. On harder dailies you can step down from the case menu if the next easier edition is still unsolved. Your harder draft stays saved.
 
 **Curious about Medium?** In **Games**, open **Mini cases** and tap **Ready for Medium? Try a guided case**. You can also open **How to play**, then **Learn three Medium moves**. In this short exercise you use one person’s two possible seats to keep a whole column free, use the two-person room rule, then follow a link between two guests in both directions. You can practise as often as you want. It’s untimed and leaves your stats and daily choice unchanged.
@@ -84,17 +84,27 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - **Check every alternative** shows longer proofs. Tap the trial number to choose a possibility. **Skip to contradiction** jumps to the step where an assumption breaks a rule.
 - **Pause** stops the timer. It also stops while you read the rules, change play settings or leave the app. If a call interrupts you, tap **Resume** to return to the page you were using. **Focus mode** hides the timer.
 
+## After a solve
+
+Tap the finished model or the grid button to open **Final plan**. The red figure and fallen ivory piece show who shared the room. Tap a square or choose a guest to see their position, room and original statement. The model and answers stay out of your share card.
+
 ## Other ways to play
 
 Open **Games** for the shorter cases, thefts and chapters. Use **Practice** at the top right for an extra floor plan at any level. **Archive** keeps all 256 practice cases and the previous dailies. Each puzzle keeps its own moves.
+
+In **Archive**, **In progress** finds every unfinished plan you’ve marked, including boards hidden from Today. You can search for a case by title, number or date. Try “19 Dec” or “Case 19”.
+
+On an earlier test build, **Submit accusation** was called **Confirm** or **Check my theory**.
 
 **Lost & found** lets you choose a theft by its missing object. Open it in **Games** or **Record**. Use the arrows or the drawer menu to move between the eight collections. Tap an object to play its case. A tick means you’ve already returned it. Tapping a returned object opens the solution. The same cases count here and in the two theft games, so your previous solves carry over.
 
 **Mini cases** use the Easy rules on a 4 × 4 plan. Each set of twenty practises a skill. Try sitting on furniture, checking neighbouring objects, tracing room boundaries, reading lines and edges, connecting guests, then testing alternatives.
 
+**Medium on your own** is just under the guided lesson in **Mini cases**. Pick one of seven 5 × 5 plans. These are full Medium cases, starting with the shortest. A move here appears on the same board in Practice. Your usual level stays the same.
+
 **The last two** gives you 20 short practice puzzles. Open **Games**, then **Mini cases**. Two guests are already seated. Use the third guest’s clue to find two possible squares. The victim takes the remaining row and column. Choose the square that leaves the victim with just one companion, then name that person. In the first ten problems, both possibilities are outlined. From problem 11 you find them yourself. Tap **Show the two squares** at any time for help. A wrong choice shows you how the room count changes. Use the arrows or the problem menu to skip or replay. The exercise keeps its own score. It never changes your daily level, streak or record.
 
-**Spot the lie** has one thief and exactly one false statement. A **Confirmed fact** is always true. Choose the liar and the thief in either order. The same guest can be both. Tap **Confirm** to check the two together. Use the top-right picker to change books. Each book contains 12 thefts. Tap the book number to jump by title, or use the arrows to turn a page.
+**Spot the lie** has one thief and exactly one false statement. A **Confirmed fact** is always true. Choose the liar and the thief in either order. The same guest can be both. Tap **Submit accusation** to check the two together. Use the top-right picker to change books. Each book contains 12 thefts. Tap the book number to jump by title, or use the arrows to turn a page.
 
 - Use the lightbulb to ask for a starting hint. Ask for a second hint for a more specific suggestion.
 - **Test a theory** saves your marks for each suspect separately. Mark the statements as true or false under one assumption. Tap a selected mark again to clear it. With two false marks, tap **Check two false marks**. With more, **Choose two false marks** lets you check just those two. Two verified lies rule out the suspect. Your other marks stay unchecked. To prove the suspect fits, check a complete page. If it fits, **Use this theory** transfers your choices. You still decide whether to confirm.
@@ -103,7 +113,7 @@ Open **Games** for the shorter cases, thefts and chapters. Use **Practice** at t
 - “One or the other, but not both” needs exactly one true detail. In the practice example, change the facts and predict whether the statement is true or false.
 - After solving, open **Follow the deduction**. Compare any suspect with the answer to see which statements fit that choice and why.
 
-**Partners in crime** has two thieves and one liar in each of 24 cases. Choose **Games**, then **Partners in crime**. Tap **Thieves** to select two guests and **Liar** to choose who lied. Tap **Check my theory** to test your accusation. One thief can also be the liar.
+**Partners in crime** has two thieves and one liar in each of 24 cases. Choose **Games**, then **Partners in crime**. Tap **Thieves** to select two guests and **Liar** to choose who lied. Tap **Submit accusation** to check your final answer. One thief can also be the liar.
 
 - Use a star to mark a witness you trust. It’s your working note and you can still choose that person as the liar.
 - **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Your notes** keeps it separate from checked pages. The game has yet to verify those marks.
