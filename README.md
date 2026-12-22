@@ -4,13 +4,21 @@
 
 [Contact support](mailto:nfbr.9819@gmail.com?subject=Pocket%20Whodunit%20support) · [Privacy policy](PRIVACY.md)
 
-[Choose a level](#choose-your-daily-level) · [Rules](#how-to-solve-a-case) · [Tools](#tools-for-tricky-grids) · [Other games](#other-ways-to-play) · [Troubleshooting](#troubleshooting) · [Get help](#get-help)
+[Choose a level](#choose-your-daily-level) · [Rules](#how-to-solve-a-case) · [Tools](#tools-for-tricky-grids) · [Other games](#other-ways-to-play)
+
+[Streaks and progress](#streaks-and-progress) · [Share a win](#share-a-win) · [Comfortable play](#comfortable-play) · [Troubleshooting](#troubleshooting) · [Get help](#get-help)
 
 ## Choose your daily level
 
-All four levels are open from day one. Tapping **Easy**, **Medium**, **Hard** or **Expert** above Play sets your usual level for today and future days. Start on Easy for shorter deductions. Harder boards ask you to connect several statements, sometimes on the same size grid.
+Start on **Easy** for a direct first move. The selected guest’s clues fit just one square. At harder levels, you’ll need to connect several statements, sometimes on the same size grid. All four levels are open from day one.
 
-The game remembers your level. Tap **Your level** to see the two ways to switch. **Play once** opens a different version without changing tomorrow’s level. **Make my level** changes your usual version. You can switch even halfway through a case. Each version has different suspects, a different answer and its own saved time, moves and notes. **Record** shows your progress. After five solves at a level without hints or checks (including past dailies and practice), the game offers a harder case to try once. Choose **Keep Easy and stop suggestions** to stay on Easy without another invitation for that level. To show invitations again, turn **Level suggestions** off and back on in Settings. After finishing a one-off daily, you can keep that level or leave your usual choice in place. From a harder daily, the case menu can take you to the next easier version and keep your draft.
+1. To set your usual level, tap **Easy**, **Medium**, **Hard** or **Expert** above Play. Tomorrow’s case will open at the level you chose.
+2. To try another level just for today, tap **Your level**, then **Play once** beside the level you want. Tap **Make my level** if you want to keep a change.
+3. Come back to your original level at any time. It keeps its own board, time and notes. On harder dailies the case menu also lets you step down one level. Your harder draft stays saved.
+
+**Ready for more?** After five solves at a level without hints or checks, the game can suggest a harder case. Past dailies and practice count too. Finish the trial and choose whether to keep the new level. The game never moves you up on its own.
+
+**Happy on Easy?** Choose **Keep Easy and stop suggestions** to stay there without another invitation for that level. To see invitations again, turn **Level suggestions** off and back on in Settings. **Record** shows your progress.
 
 ## How to solve a case
 
@@ -79,15 +87,23 @@ Open a solved floor plan and tap **Share result**. Preview the illustrated case 
 
 **A hint asks you to review a cross?** Use **Review my crosses** to lift manual crosses while keeping your pencil notes. Tap **Undo** if you want them back.
 
-**Missing a draft?** Switch back to the level you played. Unfinished levels also appear below the daily case. If two saves conflict, choose **Compare saved drafts** on Today. The two plans show which squares differ. Compare their marks and elapsed times before choosing. **Continue current draft** keeps both versions. Newer saves also show when they were saved. Restoring the other draft keeps the first available. **Keep current** asks before hiding the other draft permanently. **Continue this draft** opens your choice. A solved case stays solved.
+**Missing a draft?**
+
+1. Choose the level you played. Look below the daily case for unfinished versions. For another date, open **Archive** and check **Played**.
+2. If two saves conflict, tap **Compare saved drafts** on Today. Compare the highlighted squares, notes and times. Recent saves also show when you saved them.
+3. To keep both, tap **Continue current draft**. To switch, tap **Use other draft** and confirm. Your previous plan becomes the backup. **Continue this draft** opens the plan you chose.
+
+**Keep current** permanently hides the extra draft. The game asks you to confirm. Cancel if you want to keep both. Solved cases stay solved.
 
 Saves stay on the device. Deleting the app and its data removes your progress. Update the app in place to keep your games.
 
 ## Comfortable play
 
-Turn on **Confirm each move** for a preview, **Initials only** for simpler tokens or **Focus mode** to hide the timer. Sound is optional and starts off. Adjust text size and VoiceOver in iOS Settings. Pinch to zoom. For larger buttons, tap **Square**, pick the row and column and check the square before you confirm. At accessibility text sizes, tap the active statement to read it in full. If you scroll past your selected guest, use the button with their name to return to them.
+Turn on **Confirm each move** for a preview, **Initials only** for simpler tokens or **Focus mode** to hide the timer. Sound is optional and starts off. Adjust text size and VoiceOver in iOS Settings. Pinch to zoom. For larger buttons, tap **Square**, pick the row and column and check the square before you confirm. At accessibility text sizes, tap **Clue** for the full statement. **All clues** lets you read the complete list. If you scroll past your selected guest, use the button with their name to return to them.
 
 ## Get help
+
+In the game, open **Settings**, then **Help and contact** to return here. For offline help, choose **How to play**.
 
 Email [nfbr.9819@gmail.com](mailto:nfbr.9819@gmail.com?subject=Pocket%20Whodunit%20support) with your iPhone model, iOS version and what happened. For puzzle questions, include the date, case title and level. For other modes, give the mini number, chapter title or the name of the missing item. Please leave out passwords, Apple Account details and other private information.
 
