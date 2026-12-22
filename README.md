@@ -10,9 +10,16 @@
 
 ## Choose your daily level
 
-This guide covers version 1.0 from build 3. If you have a test build that blocks chairs, keep the app installed and update in place when the new build appears. Your moves and progress carry over.
+### Your first case
 
-Every date offers four different boards, all open from the start. Each level adds a new kind of deduction, even when the boards are the same size.
+1. Set **Easy** on Today and tap **Play Easy**. The selected guest has a clue with one possible square.
+2. Tap that square. A small ring marks a chair, bed or rug you can use. “Beside” means one step sideways, up or down in the same room.
+3. Keep one guest per row and column. Place the victim where the last open lines meet.
+4. Tap **Solve** and name the only other person in the victim’s room. You can retry.
+
+**Need a quick fix?** [Find a missing draft, fix a blocked square or check your streak](#troubleshooting). To keep your old game, install updates in place.
+
+Every date offers four different boards, all open from the start. Each step introduces a different kind of deduction. Familiarity makes a difference too. An Expert clue that clicks straight away might take you less time than yesterday’s Hard case.
 
 | Choose | What to expect |
 | --- | --- |
@@ -23,7 +30,7 @@ Every date offers four different boards, all open from the start. Each level add
 
 1. Under **Set daily level**, tap **Easy**, **Medium**, **Hard** or **Expert**. Tomorrow’s case will open at the level you chose.
 2. For a single case, tap **Try once**, then **Play once** beside the level you want. With larger accessibility text, open **Daily level** to see both choices. Tap **Make my level** if you want to keep a change.
-3. Come back to your original level at any time. It keeps its own board, time and notes. On harder dailies the case menu also lets you step down one level. Your harder draft stays saved.
+3. Come back to your original level at any time. It keeps its own board, time and notes. On harder dailies you can step down from the case menu if the next easier edition is still unsolved. Your harder draft stays saved.
 
 **Curious about Medium?** In **Mini cases**, tap **Ready for Medium? Try a guided case**. You can also open **How to play**, then **Learn two Medium moves**. In this short exercise you use one person’s two possible seats to keep a whole column free, then use the two-person room rule before making the last placement. You can practise as often as you want. It’s untimed and leaves your stats and daily choice unchanged.
 
@@ -40,7 +47,7 @@ Place each guest, including the victim, once on the floor plan. Every row and ev
 3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
 4. Use the two-person rule while you solve. Exactly two people are in the victim’s room, including the victim. The other is the murderer. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer. We check the placements and the suspect together. Open **Check my placements** for a separate mistake check.
 
-On Easy, start with the selected guest. The game can select the next useful statement after you make a placement. Turn this off with **Next clue on Easy** in the case menu or Settings. The victim has no statement on Easy. Use the intersection of the remaining row and column. In harder cases, read the victim’s evidence along with the other clues.
+On Easy, start with the selected guest when **Next clue on Easy** is on. The game can select the next useful statement after you make a placement. Turn this off with **Next clue on Easy** in the case menu or Settings. The victim has no statement on Easy. Use the intersection of the remaining row and column. In harder cases, read the victim’s evidence along with the other clues.
 
 Open **How to play** from Today or a case menu. In **Basics**, tap **Link two unplaced guests** to practise a one-column clue from both directions. Try **Hard and Expert deductions** for three short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns. The final example uses three guests and three columns.
 
@@ -85,7 +92,7 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - “One or the other, but not both” needs exactly one true detail. In the practice example, change the facts and predict whether the statement is true or false.
 - After solving, open **Follow the deduction**. Compare any suspect with the answer to see which statements fit that choice and why.
 
-**Partners in crime** has two thieves and one liar in each of 24 cases. Open **Spot the lie** and use the picker at the top right. Tap **Thieves** to select two guests and **Liar** to choose who lied. One thief can also be the liar.
+**Partners in crime** has two thieves and one liar in each of 24 cases. Open **Spot the lie** and use the picker at the top right. Tap **Thieves** to select two guests and **Liar** to choose who lied. Tap **Check my theory** to test your accusation. One thief can also be the liar.
 
 - Use a star to mark a witness you trust. It’s your working note and you can still choose that person as the liar.
 - **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Your notes** keeps it separate from checked pages. The game has yet to verify those marks.
@@ -111,6 +118,8 @@ The game works offline. To open today’s case from your Home Screen, add the Po
 Asking for hints or a mistake check keeps your streak and unlocks intact. To set a best time, finish on your first accusation without using a hint or mistake check. A retry still counts as a solve. If the grid is correct before midnight, you have until ten past midnight to name the murderer. This also works if you return through the calendar. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case. If you cross time zones, a case you already opened keeps its date. When the clock moves back a day, that credit appears once the date arrives locally. Travelling east can shorten the day. The midnight deadline follows local time.
 
 ## Share a win
+
+In either theft game, **Share without spoilers** shares the case number and a success message. On a solved floor plan, both the image and the exact text line are available to preview before you share.
 
 Open a solved floor plan and tap **Share result**. Preview the illustrated case card and choose whether to include the time and current streak. **Share card** opens the iOS share sheet with the picture. **Share text** uses a single line instead. Neither shows the plan or the solution. In Focus mode, time and streak start hidden.
 
