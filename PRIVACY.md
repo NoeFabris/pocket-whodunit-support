@@ -1,6 +1,6 @@
 # Pocket Whodunit privacy policy
 
-Effective 21 December 2026  
+Effective 22 December 2026  
 Publisher Noè Fabris
 
 **Pocket Whodunit and its iPhone widget do not collect data.**
@@ -11,13 +11,15 @@ No account is required. There are no ads, tracking services or analytics tools. 
 
 ## Local storage
 
-The game keeps settings, board positions, pencil notes, move history, times, finished cases, streaks and pins on your device. It uses the local date to select the daily case. The widget reads a bundled list of daily titles, sizes and difficulties. It does not read saved games.
+The game stores settings, boards, notes, move history, times, completed cases, streaks, exhibits and chapter progress on this device. It uses the local date to choose the daily case. The game keeps alternate drafts in case of a save conflict and an extra copy of story and theft milestones in local app storage.
+
+The widget uses its own bundled list of titles and art. The app shares a small status summary with its own widget through storage on your device. This contains the date, chosen daily level, the number of guests placed, total guests, whether you started or finished that board, whether you earned today’s streak credit and the length of your streak. The widget receives no guest positions, answers or move history. The summary does not go to the developer or to a server.
 
 Local progress stays on your device until you delete the app and its data. Offloading an app keeps its data. Device backups may retain copies under your Apple backup settings. There is no developer account or server profile to delete.
 
 ## Your choices
 
-If you choose to share a result, iOS shows the share sheet. You choose the destination. The shared text may include a case number or date, difficulty and elapsed time. It does not include the solution or the board. The chosen app or service handles the shared text under its own policy.
+If you choose to share a result, iOS shows the share sheet. You choose the destination. The shared text may include a case number or date, difficulty, elapsed time and whether you used help. It does not include the solution or the board. The chosen app or service handles the shared text under its own policy.
 
 Opening the developer’s website, viewing online documentation or sending a support email is optional. Your browser, email provider and the sites you visit have their own privacy practices. Apple may process App Store downloads and diagnostics separately according to your settings.
 
