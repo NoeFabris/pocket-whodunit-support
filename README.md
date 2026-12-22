@@ -82,11 +82,12 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 
 **Partners in crime** has two thieves and one liar in each of 24 cases. Open **Spot the lie** and use the picker at the top right. Tap **Thieves** to select two guests and **Liar** to choose who lied. One thief can also be the liar.
 
-- **Test this pair** opens a fresh page for each pair. With two false marks you can provisionally **Set aside** an unfinished page. **Your notes** lets you return to it. The game has yet to verify those marks.
+- **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Your notes** keeps it separate from checked pages. The game has yet to verify those marks.
 - Complete all the statements, then tap **Check my marks**. The game checks the entire page. Changing a mark invalidates its previous result.
-- Need a lead? Open the first hint, then **Which witness first?**
+- Need a lead? Open the first hint, then **Which witness first?** Tap **See an example** for seven practice statements. These leave your marks untouched.
+- After solving, compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
 
-**The Missing Codicil** is a five-chapter mystery. Finish one case to open the first chapter. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show me why** to see which clue doesn’t fit. Tap a position to change it or swap two guests. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
+**The Missing Codicil** is a five-chapter mystery. Finish one case to open the first chapter. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit. Tap a position to change it or swap two guests. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
 
 ## Streaks and progress
 
