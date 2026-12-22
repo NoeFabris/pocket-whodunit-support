@@ -88,62 +88,6 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 
 Tap the finished model or the grid button to open **Final plan**. The red figure and fallen ivory piece show who shared the room. Tap a square or choose a guest to see their position, room and original statement. The model and answers stay out of your share card.
 
-## Other ways to play
-
-Open **Games** for the shorter cases, thefts and chapters. Use **Practice** at the top right for an extra floor plan at any level. **Archive** keeps all 256 practice cases and the previous dailies. Each puzzle keeps its own moves.
-
-In **Archive**, **In progress** finds every unfinished plan you’ve marked, including boards hidden from Today. You can search for a case by title, number or date. Try “19 Dec” or “Case 19”.
-
-On an earlier test build, **Submit accusation** was called **Confirm** or **Check my theory**.
-
-**Lost & found** lets you choose a theft by its missing object. Open it in **Games** or **Record**. Use the arrows or the drawer menu to move between the eight collections. Tap an object to play its case. A tick means you’ve already returned it. Tapping a returned object opens the solution. The same cases count here and in the two theft games, so your previous solves carry over.
-
-**Mini cases** use the Easy rules on a 4 × 4 plan. Each set of twenty practises a skill. Try sitting on furniture, checking neighbouring objects, tracing room boundaries, reading lines and edges, connecting guests, then testing alternatives.
-
-**Medium on your own** is just under the guided lesson in **Mini cases**. Pick one of seven 5 × 5 plans. These are full Medium cases, starting with the shortest. A move here appears on the same board in Practice. Your usual level stays the same.
-
-**The last two** gives you 20 short practice puzzles. Open **Games**, then **Mini cases**. Two guests are already seated. Use the third guest’s clue to find two possible squares. The victim takes the remaining row and column. Choose the square that leaves the victim with just one companion, then name that person. In the first ten problems, both possibilities are outlined. From problem 11 you find them yourself. Tap **Show the two squares** at any time for help. A wrong choice shows you how the room count changes. Use the arrows or the problem menu to skip or replay. The exercise keeps its own score. It never changes your daily level, streak or record.
-
-**Spot the lie** has one thief and exactly one false statement. A **Confirmed fact** is always true. Choose the liar and the thief in either order. The same guest can be both. Tap **Submit accusation** to check the two together. Use the top-right picker to change books. Each book contains 12 thefts. Tap the book number to jump by title, or use the arrows to turn a page.
-
-- Use the lightbulb to ask for a starting hint. Ask for a second hint for a more specific suggestion.
-- **Test a theory** saves your marks for each suspect separately. Mark the statements as true or false under one assumption. Tap a selected mark again to clear it. With two false marks, tap **Check two false marks**. With more, **Choose two false marks** lets you check just those two. Two verified lies rule out the suspect. Your other marks stay unchecked. To prove the suspect fits, check a complete page. If it fits, **Use this theory** transfers your choices. You still decide whether to confirm.
-- Need help with a checked page? Choose **Explain one incorrect mark**. You’ll see one statement and why it would be true or false. Your pencil marks stay put.
-- An “if” claim fails only when the first part holds and the second part fails. If someone says “If Elsie is right, so is Mae”, first test Elsie’s claim. If she’s right, Mae must also be right. If she’s wrong, that particular condition doesn’t apply.
-- “One or the other, but not both” needs exactly one true detail. In the practice example, change the facts and predict whether the statement is true or false.
-- After solving, open **Follow the deduction**. Compare any suspect with the answer to see which statements fit that choice and why.
-
-**Partners in crime** has two thieves and one liar in each of 24 cases. Choose **Games**, then **Partners in crime**. Tap **Thieves** to select two guests and **Liar** to choose who lied. Tap **Submit accusation** to check your final answer. One thief can also be the liar.
-
-- Use a star to mark a witness you trust. It’s your working note and you can still choose that person as the liar.
-- **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Your notes** keeps it separate from checked pages. The game has yet to verify those marks.
-- Mark two statements false and tap **Verify two lies**. If you marked more than two false, tap **Choose two** first. Two verified lies rule out the pair, even if the other rows are blank. Tap a selected mark again to clear it. **See both claims** explains the result. If the check fails, **Explain one incorrect mark** lets you examine one row.
-- To confirm a possible solution, complete the statements and tap **Check my marks**. The game checks the entire page, even if you’ve already proved two lies. Correcting another row leaves those two verified statements in place. If a page shows **Needs recheck**, change a mark before testing again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
-- Need a lead? Open the first hint, then **Try an assumption**. Tap **See an example** for practice statements. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
-- After solving, read the confession to find out why the witness lied. The explanation quotes the witnesses as you work through the evidence. Tap **Inspect any pair** to compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
-
-**The Missing Codicil** is a five-chapter mystery. Finish one case to open the first chapter. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit. Tap two names to swap their places. Tap the first name again to cancel. **Undo** reverses a move even after you close the case. On a draft from an earlier version without a move history, **Remove last** takes the last guest out of the line. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
-
-After chapter four, look for **Sixpence in the hat**. You can try this extra deduction before moving on, or return later. Solving it marks it complete. Revealing the answer leaves it open to solve yourself. You can replay it without changing your chapter progress.
-
-If you already tried an order, the game remembers it. After you solve the chapter, tap **Review last attempt** to see where the two orders diverged. This works at the final table too.
-
-## Streaks and progress
-
-A new case opens at local midnight. Finishing any one daily board on its date earns one day of streak credit. You’re free to play other levels of the same case. Solving them won’t add extra days. You can catch up in **Archive**, browse the calendar, or find a draft under **Played**. The archive level filter never changes your daily preference.
-
-Open **Record** to see your run and your progress at each level. Tap an exhibit to see its goal. An earned exhibit contains a short note. Use the arrows to browse all nine.
-
-The game works offline. To open today’s case from your Home Screen, add the Pocket Whodunit widget. iOS schedules widget updates, so a recent change may take a little while to appear. Tap the widget to open the current day.
-
-Asking for hints or a mistake check keeps your streak and unlocks intact. To set a best time, finish on your first accusation without using a hint or mistake check. A retry still counts as a solve. If the grid is correct before midnight, you have until ten past midnight to name the murderer. This also works if you return through the calendar. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case. If you cross time zones, a case you already opened keeps its date. When the clock moves back a day, that credit appears once the date arrives locally. Travelling east can shorten the day. The midnight deadline follows local time.
-
-## Share a win
-
-In either theft game, **Share without spoilers** shares the case number and a success message. On a solved floor plan, both the image and the exact text line are available to preview before you share.
-
-Open a solved floor plan and tap **Share**. Preview the illustrated case card and choose whether to include the time and current streak. **Share card** opens the iOS share sheet with the picture. **Share text** uses a single line instead. Neither shows the plan or the solution. In Focus mode, time and streak start hidden.
-
 ## Troubleshooting
 
 **Why didn’t my archive solve extend my streak?** Only the day’s own case earns credit for that date. A missed date stays open for practice. You can see completed days in Record.
@@ -168,6 +112,60 @@ If a backup is available but its main save can’t open yet, the game keeps the 
 If only an undo history is damaged, the game can recover a verified board and keep the original file. If switching drafts would give you a faster time for a personal record, the game keeps the longer time.
 
 Saves stay on the device. Deleting the app and its data removes your progress. Update the app in place to keep your games.
+
+## Other ways to play
+
+Open **Games** for the shorter cases, thefts and chapters. Use **Practice** at the top right for an extra floor plan at any level. **Archive** keeps all 256 practice cases and the previous dailies. Each puzzle keeps its own moves.
+
+In **Archive**, **In progress** finds every unfinished plan you’ve marked, including boards hidden from Today. You can search for a case by title, number or date. Try “19 Dec” or “Case 19”.
+
+**Lost & found** lets you choose a theft by its missing object. Open it in **Games** or **Record**. Use the arrows or the drawer menu to move between the eight collections. Tap an object to play its case. A tick means you’ve already returned it. Tapping a returned object opens the solution. The same cases count here and in the two theft games, so your previous solves carry over.
+
+**Mini cases** use the Easy rules on a 4 × 4 plan. Each set of twenty practises a skill. Try sitting on furniture, checking neighbouring objects, tracing room boundaries, reading lines and edges, connecting guests, then testing alternatives.
+
+**Medium on your own** is just under the guided lesson in **Mini cases**. Pick one of seven 5 × 5 plans. These are full Medium cases, starting with the shortest. A move here appears on the same board in Practice. Your usual level stays the same.
+
+**The last two** gives you 20 short practice puzzles. Open **Games**, then **Mini cases**. Two guests are already seated. Use the third guest’s clue to find two possible squares. The victim takes the remaining row and column. Choose the square that leaves the victim with just one companion, then name that person. In the first ten problems, both possibilities are outlined. From problem 11 you find them yourself. Tap **Show the two squares** at any time for help. A wrong choice shows you how the room count changes. Use the arrows or the problem menu to skip or replay. The exercise keeps its own score. It never changes your daily level, streak or record.
+
+**Spot the lie** has one thief and exactly one false statement. A **Confirmed fact** is always true. Choose the liar and the thief in either order. The same guest can be both. Tap **Submit accusation** to check the two together. Use the top-right picker to change books. Each book contains 12 thefts. Tap the book number to jump by title, or use the arrows to turn a page.
+
+- Use the lightbulb to ask for a starting hint. Ask for a second hint for a more specific suggestion.
+- **Test a theory** saves your marks for each suspect separately. Mark the statements as true or false under one assumption. Tap a selected mark again to clear it. With two false marks, tap **Check two false marks**. With more, **Choose two false marks** lets you check just those two. Two verified lies rule out the suspect. Your other marks stay unchecked. To prove the suspect fits, check a complete page. If it fits, **Use this theory** transfers your choices. You still decide whether to confirm.
+- Need help with a checked page? Choose **Explain one incorrect mark**. You’ll see one statement and why it would be true or false. Your pencil marks stay put.
+- An “if” claim fails only when the first part holds and the second part fails. If someone says “If Elsie is right, so is Mae”, first test Elsie’s claim. If she’s right, Mae must also be right. If she’s wrong, that particular condition doesn’t apply.
+- “One or the other, but not both” needs exactly one true detail. In the practice example, change the facts and predict whether the statement is true or false.
+- After solving, open **Follow the deduction**. Compare any suspect with the answer to see which statements fit that choice and why.
+
+**Partners in crime** has two thieves and one liar in each of 24 cases. Choose **Games**, then **Partners in crime**. Tap **Thieves** to select two guests and **Liar** to choose who lied. Tap **Submit accusation** to check your final answer. One thief can also be the liar.
+
+- Use a star to mark a witness you trust. It’s your working note and you can still choose that person as the liar.
+- **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Notes** keeps it separate from checked pages. The game has yet to verify those marks.
+- Mark two statements false and tap **Verify two lies**. If you marked more than two false, tap **Choose two** first. Two verified lies rule out the pair, even if the other rows are blank. Tap a selected mark again to clear it. **See both claims** explains the result. If the check fails, **Explain one incorrect mark** lets you examine one row.
+- To confirm a possible solution, complete the statements and tap **Check my marks**. The game checks the entire page, even if you’ve already proved two lies. Correcting another row leaves those two verified statements in place. If a page shows **Needs recheck**, change a mark before testing again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
+- Need a lead? Open the first hint, then **Try an assumption**. Tap **Example** for practice statements. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
+- After solving, read the confession to find out why the witness lied. The explanation quotes the witnesses as you work through the evidence. Tap **Inspect any pair** to compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
+
+**The Missing Codicil** is a five-chapter mystery. Finish one case outside the tutorial to open chapter one. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit. Tap two names to swap their places. Tap the first name again to cancel. **Undo** reverses a move even after you close the case. On a draft from an earlier version without a move history, **Remove last** takes the last guest out of the line. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
+
+After chapter four, look for **Sixpence in the hat**. You can try this extra deduction before moving on, or return later. Solving it marks it complete. Revealing the answer leaves it open to solve yourself. You can replay it without changing your chapter progress.
+
+If you already tried an order, the game remembers it. After you solve the chapter, tap **Review last attempt** to see where the two orders diverged. This works at the final table too.
+
+## Streaks and progress
+
+A new case opens at local midnight. Finishing any one daily board on its date earns one day of streak credit. You’re free to play other levels of the same case. Solving them won’t add extra days. You can catch up in **Archive**, browse the calendar, or find a draft under **Played**. The archive level filter never changes your daily preference.
+
+Open **Record** to see your run and your progress at each level. Tap an exhibit to see its goal. An earned exhibit contains a short note. Use the arrows to browse all nine.
+
+The game works offline. To open today’s case from your Home Screen, add the Pocket Whodunit widget. iOS schedules widget updates, so a recent change may take a little while to appear. Tap the widget to open the current day.
+
+Asking for hints or a mistake check keeps your streak and unlocks intact. To set a best time, finish on your first accusation without using a hint or mistake check. A retry still counts as a solve. If the grid is correct before midnight, you have until ten past midnight to name the murderer. This also works if you return through the calendar. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case. If you cross time zones, a case you already opened keeps its date. When the clock moves back a day, that credit appears once the date arrives locally. Travelling east can shorten the day. The midnight deadline follows local time.
+
+## Share a win
+
+In either theft game, **Share without spoilers** shares the case number and a success message. On a solved floor plan, both the image and the exact text line are available to preview before you share.
+
+Open a solved floor plan and tap **Share**. Preview the illustrated case card and choose whether to include the time and current streak. **Share card** opens the iOS share sheet with the picture. **Share text** uses a single line instead. Neither shows the plan or the solution. In Focus mode, time and streak start hidden.
 
 ## Comfortable play
 
