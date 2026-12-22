@@ -12,10 +12,10 @@
 
 ### Your first case
 
-The first time you play, **Solve my first case** opens a small guided mystery. Try putting Ada on a bed. You can undo it or move her straight to a chair. **Hint** gives a nudge first. **Reveal** shows the answer to that step.
+The first time you play, **Solve my first case** opens a small guided mystery. Try putting Ada on a bed. You can undo it or move her straight to a chair. **Hint** gives a nudge first. **Reveal** shows the answer to that step. Found Theo’s bed or Rosa’s rug already? Select the guest, choose **Place** and tap the square. You can skip the pencil practice and still finish the case.
 
-1. Set **Easy** on Today and tap **Play Easy**. The selected guest has a clue with one possible square.
-2. Tap that square. A small ring marks a chair, bed or rug you can use. “Beside” means one step sideways, up or down in the same room.
+1. Set **Easy** on Today and tap **Play Easy**. With larger accessibility text, use the level selector and **Play** above the tabs. The selected guest has a clue with one possible square.
+2. Tap that square. A small ring marks a chair, bed or rug you can use. “Beside” means one step sideways, up or down in the same room. Two chairs can touch, so you can sit on one and be beside the other.
 3. Keep one guest per row and column. Place the victim where the last open lines meet.
 4. Tap **Solve** and name the only other person in the victim’s room. You can retry.
 
@@ -30,13 +30,13 @@ Every date offers four different boards, all open from the start. Each step intr
 | **Hard** | Look for a pair of guests or lines that rule out squares elsewhere. |
 | **Expert** | Combine three guests or lines. Work out which other squares they rule out. |
 
-1. On Today, tap **Easy**, **Medium**, **Hard** or **Expert**. Tomorrow’s case will open at the level you chose.
+1. On Today, tap **Easy**, **Medium**, **Hard** or **Expert**. Tomorrow’s case will open at the level you chose. After a change you can tap **Undo** above the level buttons to go straight back.
 2. For a single case, tap **Try once**, then **Play once** beside the level you want. With larger accessibility text, open **Daily level** to see both choices. Tap **Make my level** if you want to keep a change.
 3. Come back to your original level at any time. It keeps its own board, time and notes. On harder dailies you can step down from the case menu if the next easier edition is still unsolved. Your harder draft stays saved.
 
-**Curious about Medium?** In **Games**, open **Mini cases** and tap **Ready for Medium? Try a guided case**. You can also open **How to play**, then **Learn two Medium moves**. In this short exercise you use one person’s two possible seats to keep a whole column free, then use the two-person room rule before making the last placement. You can practise as often as you want. It’s untimed and leaves your stats and daily choice unchanged.
+**Curious about Medium?** In **Games**, open **Mini cases** and tap **Ready for Medium? Try a guided case**. You can also open **How to play**, then **Learn three Medium moves**. In this short exercise you use one person’s two possible seats to keep a whole column free, use the two-person room rule, then follow a link between two guests in both directions. You can practise as often as you want. It’s untimed and leaves your stats and daily choice unchanged.
 
-**Ready for more?** After five solves at a level without hints or checks, the game can suggest a harder case. Past dailies and practice count too. Finish the trial and choose whether to keep the new level. If you stay at your usual level, the game can suggest another trial after five more independent solves. The game never moves you up on its own.
+**Ready for more?** After five solves at a level without hints or checks, the game can suggest a harder case. Past dailies and practice count too. Looking at a level never uses up an offer. The first mark in a fresh trial starts the five-win break. Finish the trial and choose whether to keep the new level. If you stay at your usual level, the game can suggest another trial after five more independent solves. The game never moves you up on its own.
 
 **Happy on Easy?** Choose **Keep Easy and stop suggestions** to stay there without another invitation for that level. To see invitations again, turn **Level suggestions** off and back on in Settings. **Record** shows your progress.
 
@@ -45,7 +45,7 @@ Every date offers four different boards, all open from the start. Each step intr
 Place each guest, including the victim, once on the floor plan. Every row and every column must hold exactly one person. The diamond marks the victim. The title and opening set the scene. All the statements on the guest cards are true, including any evidence about the victim. Use every sentence on the cards. “Or” allows either option or both.
 
 1. **Look for the hollow ring.** You can sit in a **chair**, lie on a **bed**, or stand on a **rug**. Tap the object itself to place a guest there. You can also use bare floor. A cabinet, vase, lamp, desk, clock or plant blocks its square. **Key** shows the objects and room numbers.
-2. **Check the walls.** “On” means the object’s own square. “Beside” means one square up, down, left or right in the same room. A chair across a wall doesn’t count. “In a room with” can be anywhere in that room, including on the object if it can hold a guest.
+2. **Check the walls.** “On” means the object’s own square. “Beside” means one square up, down, left or right in the same room. You can sit on one chair beside a second chair. The chair you’re on and any chair across a wall don’t count. “In a room with” can be anywhere in that room, including on the object if it can hold a guest.
 3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
 4. Use the two-person rule while you solve. Exactly two people are in the victim’s room, including the victim. The other is the murderer. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer. We check the placements and the suspect together. Open **Check my placements** for a separate mistake check.
 
@@ -76,6 +76,7 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - When you tap a square occupied by another guest, the game asks before replacing them. **Undo** after a placement brings you back to the guest you moved.
 - **Pin** keeps the current statement visible while you select another guest. Pin a new statement to replace it.
 - **The eye** outlines rooms with solid lines. Dashed lines mark individual squares, such as an object or a guest you’ve placed. The magnifying glass next to a room clue zooms to that room. The small map shows which part of the plan you’re viewing. Tap **Fit** to return to the whole plan.
+- If you put three people in the victim’s room, a message explains the rule right away. Move a piece or use **Undo**. You can keep playing and the warning doesn’t count as a hint.
 - **Check** flags misplaced guests and warns about blocking crosses. Flags stay on uncorrected placements. A warning on a board with just one cross tells you that square is needed.
 - Tap **Review** beside a warning or **Review my crosses** in a hint to lift visible manual crosses in one move. People and notes stay put. Tap **Undo** to bring your crosses back. Matching arrows point out both guests if they share a row or column. That warning never counts as help.
 - **Possible squares.** Tap a statement, then **Show possible squares**. This counts as a hint. The map uses direct clues and your placements. For a clue like “I was one row above Ben”, it leaves out the bottom row even before Ben has a place. Pencil notes, crosses and other guests’ separate clues are ignored. If only one square fits, tap **Reveal the square** to see it.
@@ -87,12 +88,16 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 
 Open **Games** for the shorter cases, thefts and chapters. Use **Practice** at the top right for an extra floor plan at any level. **Archive** keeps all 256 practice cases and the previous dailies. Each puzzle keeps its own moves.
 
+**Lost & found** lets you choose a theft by its missing object. Open it in **Games** or **Record**. Use the arrows or the drawer menu to move between the eight collections. Tap an object to play its case. A tick means you’ve already returned it. Tapping a returned object opens the solution. The same cases count here and in the two theft games, so your previous solves carry over.
+
 **Mini cases** use the Easy rules on a 4 × 4 plan. Each set of twenty practises a skill. Try sitting on furniture, checking neighbouring objects, tracing room boundaries, reading lines and edges, connecting guests, then testing alternatives.
+
+**The last two** gives you 20 short practice puzzles. Open **Games**, then **Mini cases**. Two guests are already seated. Use the third guest’s clue to find two possible squares. The victim takes the remaining row and column. Choose the square that leaves the victim with just one companion, then name that person. In the first ten problems, both possibilities are outlined. From problem 11 you find them yourself. Tap **Show the two squares** at any time for help. A wrong choice shows you how the room count changes. Use the arrows or the problem menu to skip or replay. The exercise keeps its own score. It never changes your daily level, streak or record.
 
 **Spot the lie** has one thief and exactly one false statement. A **Confirmed fact** is always true. Choose the liar and the thief in either order. The same guest can be both. Tap **Confirm** to check the two together. Use the top-right picker to change books. Each book contains 12 thefts. Tap the book number to jump by title, or use the arrows to turn a page.
 
 - Use the lightbulb to ask for a starting hint. Ask for a second hint for a more specific suggestion.
-- **Test a theory** saves your marks for each suspect separately. Mark the statements as true or false under one assumption. If exactly two are marked false, tap **Check two false marks**. Two verified lies rule out the suspect. Your other marks stay unchecked. To prove the suspect fits, check a complete page. If it fits, **Use this theory** transfers your choices. You still decide whether to confirm.
+- **Test a theory** saves your marks for each suspect separately. Mark the statements as true or false under one assumption. Tap a selected mark again to clear it. With two false marks, tap **Check two false marks**. With more, **Choose two false marks** lets you check just those two. Two verified lies rule out the suspect. Your other marks stay unchecked. To prove the suspect fits, check a complete page. If it fits, **Use this theory** transfers your choices. You still decide whether to confirm.
 - Need help with a checked page? Choose **Explain one incorrect mark**. You’ll see one statement and why it would be true or false. Your pencil marks stay put.
 - An “if” claim fails only when the first part holds and the second part fails. If someone says “If Elsie is right, so is Mae”, first test Elsie’s claim. If she’s right, Mae must also be right. If she’s wrong, that particular condition doesn’t apply.
 - “One or the other, but not both” needs exactly one true detail. In the practice example, change the facts and predict whether the statement is true or false.
@@ -102,14 +107,14 @@ Open **Games** for the shorter cases, thefts and chapters. Use **Practice** at t
 
 - Use a star to mark a witness you trust. It’s your working note and you can still choose that person as the liar.
 - **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Your notes** keeps it separate from checked pages. The game has yet to verify those marks.
-- Mark exactly two statements false and tap **Verify two lies**. That’s enough to rule out a pair. The other rows can stay blank. **See both claims** explains the result. If the check fails, **Explain one incorrect mark** lets you examine one row.
-- To confirm a possible solution, complete the statements and tap **Check my marks**. The game checks the entire page. If a page shows **Needs recheck**, change a mark before testing again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
+- Mark two statements false and tap **Verify two lies**. If you marked more than two false, tap **Choose two** first. Two verified lies rule out the pair, even if the other rows are blank. Tap a selected mark again to clear it. **See both claims** explains the result. If the check fails, **Explain one incorrect mark** lets you examine one row.
+- To confirm a possible solution, complete the statements and tap **Check my marks**. The game checks the entire page, even if you’ve already proved two lies. Correcting another row leaves those two verified statements in place. If a page shows **Needs recheck**, change a mark before testing again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
 - Need a lead? Open the first hint, then **Try an assumption**. Tap **See an example** for practice statements. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
-- After solving, open the confession to find out why the witness lied. Tap **Inspect any pair** to compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
+- After solving, read the confession to find out why the witness lied. The explanation quotes the witnesses as you work through the evidence. Tap **Inspect any pair** to compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
 
-**The Missing Codicil** is a five-chapter mystery. Finish one case to open the first chapter. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit. Tap a position to change it or swap two guests. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
+**The Missing Codicil** is a five-chapter mystery. Finish one case to open the first chapter. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit. Tap two names to swap their places. Tap the first name again to cancel. **Undo** reverses a move even after you close the case. On a draft from an earlier version without a move history, **Remove last** takes the last guest out of the line. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
 
-After chapter four, look for **Sixpence in the hat**. You can try this extra deduction before moving on, or return later. It leaves your chapter progress untouched.
+After chapter four, look for **Sixpence in the hat**. You can try this extra deduction before moving on, or return later. Solving it marks it complete. Revealing the answer leaves it open to solve yourself. You can replay it without changing your chapter progress.
 
 If you already tried an order, the game remembers it. After you solve the chapter, tap **Review last attempt** to see where the two orders diverged. This works at the final table too.
 
