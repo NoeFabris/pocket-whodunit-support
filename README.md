@@ -10,20 +10,22 @@
 
 ## Choose your daily level
 
-The current guide covers the new floor plans with playable furniture. If you have an earlier test build that blocks chairs, keep it installed and update in place when an update is available. Your existing moves and progress will carry over.
+This guide covers version 1.0 from build 3. If you have a test build that blocks chairs, keep the app installed and update in place when the new build appears. Your moves and progress carry over.
 
-Every date offers four different boards, all open from the start. You can spot a change in difficulty even when the boards are the same size.
+Every date offers four different boards, all open from the start. Each level adds a new kind of deduction, even when the boards are the same size.
 
 | Choose | What to expect |
 | --- | --- |
 | **Easy** | The first statement fits just one square. Every placement gives you a direct way to place someone else. The victim goes last. |
 | **Medium** | Combine statements and compare the available rows or columns. |
-| **Hard** | Follow longer chains and look for guests who need the same small group of rows or columns. |
-| **Expert** | Work through overlapping groups. Test which possibilities force another guest out. |
+| **Hard** | Look for a pair of guests or lines that rule out squares elsewhere. |
+| **Expert** | Combine three guests or lines. Work out which other squares they rule out. |
 
-1. To set your usual level, tap **Easy**, **Medium**, **Hard** or **Expert** above Play. Tomorrow’s case will open at the level you chose.
-2. To try another level just for today, tap **Your level**, then **Play once** beside the level you want. Tap **Make my level** if you want to keep a change.
+1. Under **Set daily level**, tap **Easy**, **Medium**, **Hard** or **Expert**. Tomorrow’s case will open at the level you chose.
+2. For a single case, tap **Try once**, then **Play once** beside the level you want. With larger accessibility text, open **Daily level** to see both choices. Tap **Make my level** if you want to keep a change.
 3. Come back to your original level at any time. It keeps its own board, time and notes. On harder dailies the case menu also lets you step down one level. Your harder draft stays saved.
+
+**Curious about Medium?** In **Mini cases**, tap **Ready for Medium? Try a guided case**. You can also open **How to play**, then **Learn two Medium moves**. In this short exercise you use one person’s two possible seats to keep a whole column free, then use the two-person room rule before making the last placement. You can practise as often as you want. It’s untimed and leaves your stats and daily choice unchanged.
 
 **Ready for more?** After five solves at a level without hints or checks, the game can suggest a harder case. Past dailies and practice count too. Finish the trial and choose whether to keep the new level. The game never moves you up on its own.
 
@@ -31,12 +33,12 @@ Every date offers four different boards, all open from the start. You can spot a
 
 ## How to solve a case
 
-Place each guest, including the victim, once on the floor plan. Every row and every column must hold exactly one person. The diamond marks the victim. All the statements on the plan are true, including any evidence about the victim. Use every sentence. “Or” allows either option or both.
+Place each guest, including the victim, once on the floor plan. Every row and every column must hold exactly one person. The diamond marks the victim. The title and opening set the scene. All the statements on the guest cards are true, including any evidence about the victim. Use every sentence on the cards. “Or” allows either option or both.
 
 1. **Look for the hollow ring.** You can sit in a **chair**, lie on a **bed**, or stand on a **rug**. Tap the object itself to place a guest there. You can also use bare floor. A cabinet, vase, lamp, desk, clock or plant blocks its square. **Key** shows the objects and room numbers.
 2. **Check the walls.** “On” means the object’s own square. “Beside” means one square up, down, left or right in the same room. A chair across a wall doesn’t count. “In a room with” can be anywhere in that room, including on the object if it can hold a guest.
 3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
-4. Use the two-person rule while you solve. Only the murderer shares the diamond-shaped victim’s room. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer. We check the placements and the suspect together. Open **Check my placements** for a separate mistake check.
+4. Use the two-person rule while you solve. Exactly two people are in the victim’s room, including the victim. The other is the murderer. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer. We check the placements and the suspect together. Open **Check my placements** for a separate mistake check.
 
 On Easy, start with the selected guest. The game can select the next useful statement after you make a placement. Turn this off with **Next clue on Easy** in the case menu or Settings. The victim has no statement on Easy. Use the intersection of the remaining row and column. In harder cases, read the victim’s evidence along with the other clues.
 
@@ -67,27 +69,35 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - **Possible squares.** Tap a statement, then **Show possible squares**. A temporary plan shows where this guest could fit, using just the statement and your placements. If a clue refers to someone still unplaced, their position may narrow the options later. The plan ignores pencil notes and crosses. This counts as a hint and leaves your board unchanged.
 - **Hint** starts with a nudge. Ask for an explanation or reveal one square, then place the guest yourself.
 - **Check every alternative** shows longer proofs. Tap the trial number to choose a possibility. **Skip to contradiction** jumps to the step where an assumption breaks a rule.
-- **Pause** stops the timer. The game also pauses when you switch apps. **Focus mode** hides the timer.
+- **Pause** stops the timer. It also stops while you read the rules, change play settings or leave the app. If a call interrupts you, tap **Resume** to return to the page you were using. **Focus mode** hides the timer.
 
 ## Other ways to play
 
 **Mini cases** use the Easy rules on a 4 × 4 plan. Each set of twenty practises a skill. Try sitting on furniture, checking neighbouring objects, tracing room boundaries, reading lines and edges, connecting guests, then testing alternatives.
 
-**Spot the lie** has one thief and exactly one false statement. A **Confirmed fact** is always true. Choose the liar, then the thief. The same guest can be both. Tap **Confirm** to check the two together.
+**Spot the lie** has one thief and exactly one false statement. A **Confirmed fact** is always true. Choose the liar, then the thief. The same guest can be both. Tap **Confirm** to check the two together. Use the top-right picker to change books. Each book contains 12 thefts. Tap the book number to jump by title, or use the arrows to turn a page.
 
 - Use the lightbulb to ask for a starting hint. Ask for a second hint for a more specific suggestion.
 - **Test a theory** saves your marks for each suspect separately. Mark the statements as true or false under one assumption. Check a complete page. If it fits, **Use this theory** transfers your choices. You still decide whether to confirm.
+- Need help with a checked page? Choose **Explain one incorrect mark**. You’ll see one statement and why it would be true or false. Your pencil marks stay put.
 - An “if” claim fails only when the first part holds and the second part fails. If someone says “If Elsie is right, so is Mae”, first test Elsie’s claim. If she’s right, Mae must also be right. If she’s wrong, that particular condition doesn’t apply.
+- “One or the other, but not both” needs exactly one true detail. In the practice example, change the facts and predict whether the statement is true or false.
 - After solving, open **Follow the deduction**. Compare any suspect with the answer to see which statements fit that choice and why.
 
 **Partners in crime** has two thieves and one liar in each of 24 cases. Open **Spot the lie** and use the picker at the top right. Tap **Thieves** to select two guests and **Liar** to choose who lied. One thief can also be the liar.
 
+- Use a star to mark a witness you trust. It’s your working note and you can still choose that person as the liar.
 - **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Your notes** keeps it separate from checked pages. The game has yet to verify those marks.
-- Complete all the statements, then tap **Check my marks**. The game checks the entire page. Changing a mark invalidates its previous result.
-- Need a lead? Open the first hint, then **Which witness first?** Tap **See an example** for seven practice statements. These leave your marks untouched.
-- After solving, compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
+- Found two lies? Tap **Verify two lies**. That’s enough to rule out a pair. The other rows can stay blank. **See both claims** explains the result. If the check fails, **Explain one incorrect mark** lets you examine one row.
+- To confirm a possible solution, complete the statements and tap **Check my marks**. The game checks the entire page. If a page shows **Needs recheck**, change a mark before testing again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
+- Need a lead? Open the first hint, then **Try an assumption** Tap **See an example** for seven practice statements. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
+- After solving, open the confession to find out why the witness lied. Tap **Inspect any pair** to compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
 
 **The Missing Codicil** is a five-chapter mystery. Finish one case to open the first chapter. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit. Tap a position to change it or swap two guests. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
+
+After chapter four, look for **Sixpence in the hat**. You can try this extra deduction before moving on, or return later. It leaves your chapter progress untouched.
+
+If you already tried an order, the game remembers it. After you solve the chapter, tap **Review last attempt** to see where the two orders diverged. This works at the final table too.
 
 ## Streaks and progress
 
@@ -97,7 +107,7 @@ Open **Record** to see your run and your progress at each level. Tap an exhibit 
 
 The game works offline. To open today’s case from your Home Screen, add the Pocket Whodunit widget. iOS schedules widget updates, so a recent change may take a little while to appear. Tap the widget to open the current day.
 
-Asking for hints or a mistake check keeps your streak and unlocks intact. Only solves without that help can set a new best time. If the grid is correct before midnight, you have until ten past midnight to name the murderer. This also works if you return through the calendar. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case.
+Asking for hints or a mistake check keeps your streak and unlocks intact. To set a best time, finish on your first accusation without using a hint or mistake check. A retry still counts as a solve. If the grid is correct before midnight, you have until ten past midnight to name the murderer. This also works if you return through the calendar. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case. If you cross time zones, a case you already opened keeps its date. When the clock moves back a day, that credit appears once the date arrives locally. Travelling east can shorten the day. The midnight deadline follows local time.
 
 ## Share a win
 
@@ -109,13 +119,18 @@ Open a solved floor plan and tap **Share result**. Preview the illustrated case 
 
 **A hint asks you to review a cross?** Use **Review my crosses** to lift manual crosses while keeping your pencil notes. Tap **Undo** if you want them back.
 
+**Looking without making a mark?** The timer keeps your thinking time, but just looking won’t put a case on the unfinished list.
+
 **Missing a draft?**
 
-1. Choose the level you played. Look below the daily case for unfinished versions. For another date, open **Archive** and check **Played**.
-2. If two saves conflict, tap **Compare saved drafts** on Today. Compare the highlighted squares, notes and times. Recent saves also show when you saved them.
-3. To keep both, tap **Continue current draft**. To switch, tap **Use other draft** and confirm. Your previous plan becomes the backup. **Continue this draft** opens the plan you chose.
+1. Choose the level you played. Look below the daily case for unfinished versions. Other dates appear below these. If there’s more than one, open **Unfinished dailies**. You can also find past dates in **Archive** under **Played**.
+2. **Hide draft from Today** in the case menu puts the reminder away. Open the case again in the level picker, Archive or Mini cases to bring it back. You keep your notes, moves and time.
+3. If two saves conflict, tap **Compare saved drafts** on Today. Compare the highlighted squares, notes and times. Recent saves also show when you saved them.
+4. To keep both, tap **Continue current draft**. To switch, tap **Use other draft** and confirm. Your previous plan becomes the backup. **Continue this draft** opens the plan you chose.
 
 **Keep current** permanently hides the extra draft. The game asks you to confirm. Cancel if you want to keep both. Solved cases stay solved.
+
+If only an undo history is damaged, the game can recover a verified board and keep the original file. If switching drafts would give you a faster time for a personal record, the game keeps the longer time.
 
 Saves stay on the device. Deleting the app and its data removes your progress. Update the app in place to keep your games.
 
