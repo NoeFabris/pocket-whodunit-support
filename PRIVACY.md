@@ -19,9 +19,9 @@ Local progress stays on your device until you delete the app and its data. Offlo
 
 ## Your choices
 
-If you choose to share a result, iOS shows the share sheet. You choose the destination. The shared text may include a case number or date, difficulty, elapsed time and whether you used help. It does not include the solution or the board. The chosen app or service handles the shared text under its own policy.
+If you choose **Share result**, the game prepares a picture or text on your device. For a floor plan, you can leave out the time and streak. A result can include the title, illustration, case number or date, difficulty and use of help. The game never includes the solution or board. You choose the destination in the iOS share sheet. The receiving app or service handles the result under its own policy.
 
-Opening the developer’s website, viewing online documentation or sending a support email is optional. Your browser, email provider and the sites you visit have their own privacy practices. Apple may process App Store downloads and diagnostics separately according to your settings.
+GitHub hosts this policy and the support guide. Visiting either page is optional and is covered by [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Your browser, email provider and any other sites you visit have their own privacy practices. Apple may process downloads and diagnostics separately according to your settings.
 
 ## Support and questions
 

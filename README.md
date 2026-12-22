@@ -8,9 +8,9 @@
 
 ## Choose your daily level
 
-Choose **Easy**, **Medium**, **Hard** or **Expert** above Play. Start on Easy for shorter deductions. Harder boards ask you to connect several statements, sometimes on the same size grid.
+All four levels are open from day one. Tapping **Easy**, **Medium**, **Hard** or **Expert** above Play sets your usual level for today and future days. Start on Easy for shorter deductions. Harder boards ask you to connect several statements, sometimes on the same size grid.
 
-The game remembers your level. Tap **Your level** to open the choices. **Play once** opens a different version without changing tomorrow’s level. **Make my level** changes your usual version. You can switch even halfway through a case. Each version has different suspects, a different answer and its own saved time, moves and notes. **Record** shows your progress. After five solves at a level without hints or checks, the game offers a harder case to try once. Choose **Keep Easy and stop suggestions** to stay on Easy without another invitation for that level. You can turn off **Level suggestions** in Settings. From a harder daily, the case menu can take you to the next easier version and keep your draft.
+The game remembers your level. Tap **Your level** to see the two ways to switch. **Play once** opens a different version without changing tomorrow’s level. **Make my level** changes your usual version. You can switch even halfway through a case. Each version has different suspects, a different answer and its own saved time, moves and notes. **Record** shows your progress. After five solves at a level without hints or checks, the game offers a harder case to try once. Choose **Keep Easy and stop suggestions** to stay on Easy without another invitation for that level. You can turn off **Level suggestions** in Settings. From a harder daily, the case menu can take you to the next easier version and keep your draft.
 
 ## How to solve a case
 
@@ -21,7 +21,7 @@ A guest has been murdered. Rebuild the last moment before the crime. Tap a portr
 3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
 4. Use the two-person rule while you solve. Only the murderer shares the diamond-shaped victim’s room. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer.
 
-Open **How to play** from Today or a case menu, then tap **Try two deductions** for two short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns.
+Open **How to play** from Today or a case menu. In **Basics**, tap **Try two deductions** for two short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns.
 
 ### Which squares are beside the lamp?
 
@@ -43,8 +43,10 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - **Note** adds a possible guest to a square. Select a portrait and tap the square. Add several initials if you like. Crosses and guests cover notes temporarily. Moving the guest or removing the cross brings the notes back. Erase clears the square. Hold a note or guest to magnify that square and read all the names and statements.
 - **Pin** keeps the current statement visible while you select another guest.
 - **The eye** outlines rooms with solid lines. Dashed lines mark individual squares, such as an object or a guest you’ve placed. The magnifying glass next to a room clue zooms to that room. The small map shows which part of the plan you’re viewing. Tap **Fit** to return to the whole plan.
-- **Check** flags misplaced guests and warns if a manual cross is blocking progress. It doesn’t mark individual crosses or give a count. If you’ve drawn only one cross, a warning tells you that square is needed. Flags stay on uncorrected placements. **Review my crosses** lets you lift all your visible manual crosses in one move. People and pencil notes stay on the plan. Use Undo to put the crosses back. A clash in a row or column is always a free reminder of the rule.
-- **Hint** gives a nudge. Ask for an explanation or reveal the next square. The diagrams show what changes at each step. On a longer deduction, **Check every alternative** lets you step through the rejected possibilities. In a long trial, **Skip to contradiction** takes you straight to the point where the assumption breaks a rule. Tap the trial number at the top to jump to another possibility. Tap the highlighted square yourself to place the guest.
+- **Check** flags misplaced guests and warns about blocking crosses. Flags stay on uncorrected placements. A warning on a board with just one cross tells you that square is needed.
+- **Review my crosses** lifts visible manual crosses in one move. People and notes stay put. Tap **Undo** to bring your crosses back. A warning that two people share a row or column never counts as help.
+- **Hint** starts with a nudge. Ask for an explanation or reveal one square, then place the guest yourself.
+- **Check every alternative** shows longer proofs. Tap the trial number to choose a possibility. **Skip to contradiction** jumps to the step where an assumption breaks a rule.
 - **Pause** stops the timer. The game also pauses when you switch apps. **Focus mode** hides the timer.
 
 ## Other ways to play
@@ -61,9 +63,15 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 
 A new case opens at local midnight. Finishing any one daily board on its date earns one day of streak credit. You’re free to play other levels of the same case. Solving them won’t add extra days. You can catch up in **Archive**, browse the calendar, or find a draft under **Played**. The archive level filter never changes your daily preference.
 
+Open **Record** to see your run and your progress at each level. Tap an exhibit to see its goal. An earned exhibit contains a short note. Use the arrows to browse all nine.
+
 The game works offline. To open today’s case from your Home Screen, add the Pocket Whodunit widget. iOS schedules widget updates, so a recent change may take a little while to appear. Tap the widget to open the current day.
 
 Asking for hints or a mistake check keeps your streak and unlocks intact. Only solves without that help can set a new best time. Finish the correct grid before midnight and you have ten minutes to name the murderer. A tap on **Solve** before midnight restarts those ten minutes. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case.
+
+## Share a win
+
+Open a solved floor plan and tap **Share result**. Preview the illustrated case card and choose whether to include the time and current streak. **Share card** opens the iOS share sheet with the picture. **Share text** uses a single line instead. Neither shows the plan or the solution. In Focus mode, time and streak start hidden.
 
 ## Troubleshooting
 
