@@ -16,7 +16,7 @@ Every date offers four different boards, all open from the start. Each level add
 
 | Choose | What to expect |
 | --- | --- |
-| **Easy** | The first statement fits just one square. Every placement gives you a direct way to place someone else. The victim goes last. |
+| **Easy** | One starting statement fits just one square. Every placement gives you a direct way to place someone else. The victim goes last. |
 | **Medium** | Combine statements and compare the available rows or columns. |
 | **Hard** | Look for a pair of guests or lines that rule out squares elsewhere. |
 | **Expert** | Combine three guests or lines. Work out which other squares they rule out. |
@@ -42,7 +42,7 @@ Place each guest, including the victim, once on the floor plan. Every row and ev
 
 On Easy, start with the selected guest. The game can select the next useful statement after you make a placement. Turn this off with **Next clue on Easy** in the case menu or Settings. The victim has no statement on Easy. Use the intersection of the remaining row and column. In harder cases, read the victim’s evidence along with the other clues.
 
-Open **How to play** from Today or a case menu. In **Basics**, tap **Try three deductions** for three short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns. The final example uses three guests and three columns.
+Open **How to play** from Today or a case menu. In **Basics**, tap **Link two unplaced guests** to practise a one-column clue from both directions. Try **Hard and Expert deductions** for three short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns. The final example uses three guests and three columns.
 
 ### Which squares are beside the lamp?
 
@@ -60,14 +60,15 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 ## Tools for tricky grids
 
 - **Auto-X** adds small, open-centred crosses to the rest of the row and column when you place a guest. Move the guest and those crosses follow. Switch this off in the case menu or Settings. It never erases your marks.
-- **Cross** rules out one square. You can also hold an empty square. Repeat to remove the cross. A guest can temporarily cover a manual cross. It returns when you move the guest.
+- **Cross** rules out one square. It stays on when you change guests. Return to **Place** when you want to seat someone. You can also hold an empty square. Repeat to remove the cross. A guest can temporarily cover a manual cross. It returns when you move the guest.
 - **Note** adds a possible guest to a square. Select a portrait and tap the square. Add several initials if you like. Crosses and guests cover notes temporarily. Moving the guest or removing the cross brings the notes back. Erase clears the square. Hold a note or guest to magnify that square and read all the names and statements.
+- When you tap a square occupied by another guest, the game asks before replacing them. **Undo** after a placement brings you back to the guest you moved.
 - **Pin** keeps the current statement visible while you select another guest. Pin a new statement to replace it.
 - **The eye** outlines rooms with solid lines. Dashed lines mark individual squares, such as an object or a guest you’ve placed. The magnifying glass next to a room clue zooms to that room. The small map shows which part of the plan you’re viewing. Tap **Fit** to return to the whole plan.
 - **Check** flags misplaced guests and warns about blocking crosses. Flags stay on uncorrected placements. A warning on a board with just one cross tells you that square is needed.
 - Tap **Review** beside a warning or **Review my crosses** in a hint to lift visible manual crosses in one move. People and notes stay put. Tap **Undo** to bring your crosses back. Matching arrows point out both guests if they share a row or column. That warning never counts as help.
-- **Possible squares.** Tap a statement, then **Show possible squares**. A temporary plan shows where this guest could fit, using just the statement and your placements. If a clue refers to someone still unplaced, their position may narrow the options later. The plan ignores pencil notes and crosses. This counts as a hint and leaves your board unchanged.
-- **Hint** starts with a nudge. Ask for an explanation or reveal one square, then place the guest yourself.
+- **Possible squares.** Tap a statement, then **Show possible squares**. This counts as a hint. The map uses direct clues and your placements. For a clue like “I was one row above Ben”, it leaves out the bottom row even before Ben has a place. Pencil notes, crosses and other guests’ separate clues are ignored. If only one square fits, tap **Reveal the square** to see it.
+- **Hint** starts with a nudge. Ask for an explanation or reveal one square, then place the guest yourself. If you’ve placed someone incorrectly, the hint can explain what went wrong and take you back to that guest.
 - **Check every alternative** shows longer proofs. Tap the trial number to choose a possibility. **Skip to contradiction** jumps to the step where an assumption breaks a rule.
 - **Pause** stops the timer. It also stops while you read the rules, change play settings or leave the app. If a call interrupts you, tap **Resume** to return to the page you were using. **Focus mode** hides the timer.
 
@@ -90,7 +91,7 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Your notes** keeps it separate from checked pages. The game has yet to verify those marks.
 - Found two lies? Tap **Verify two lies**. That’s enough to rule out a pair. The other rows can stay blank. **See both claims** explains the result. If the check fails, **Explain one incorrect mark** lets you examine one row.
 - To confirm a possible solution, complete the statements and tap **Check my marks**. The game checks the entire page. If a page shows **Needs recheck**, change a mark before testing again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
-- Need a lead? Open the first hint, then **Try an assumption** Tap **See an example** for seven practice statements. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
+- Need a lead? Open the first hint, then **Try an assumption**. Tap **See an example** for seven practice statements. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
 - After solving, open the confession to find out why the witness lied. Tap **Inspect any pair** to compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
 
 **The Missing Codicil** is a five-chapter mystery. Finish one case to open the first chapter. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit. Tap a position to change it or swap two guests. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
@@ -119,7 +120,7 @@ Open a solved floor plan and tap **Share result**. Preview the illustrated case 
 
 **A hint asks you to review a cross?** Use **Review my crosses** to lift manual crosses while keeping your pencil notes. Tap **Undo** if you want them back.
 
-**Looking without making a mark?** The timer keeps your thinking time, but just looking won’t put a case on the unfinished list.
+**Looking without making a mark?** The timer keeps your thinking time. Just looking won’t put a case on the unfinished list. Unless Focus mode is on, the daily card shows how long you spent reading.
 
 **Missing a draft?**
 
