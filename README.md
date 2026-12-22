@@ -10,7 +10,7 @@
 
 All four levels are open from day one. Tapping **Easy**, **Medium**, **Hard** or **Expert** above Play sets your usual level for today and future days. Start on Easy for shorter deductions. Harder boards ask you to connect several statements, sometimes on the same size grid.
 
-The game remembers your level. Tap **Your level** to see the two ways to switch. **Play once** opens a different version without changing tomorrow’s level. **Make my level** changes your usual version. You can switch even halfway through a case. Each version has different suspects, a different answer and its own saved time, moves and notes. **Record** shows your progress. After five solves at a level without hints or checks, the game offers a harder case to try once. Choose **Keep Easy and stop suggestions** to stay on Easy without another invitation for that level. You can turn off **Level suggestions** in Settings. From a harder daily, the case menu can take you to the next easier version and keep your draft.
+The game remembers your level. Tap **Your level** to see the two ways to switch. **Play once** opens a different version without changing tomorrow’s level. **Make my level** changes your usual version. You can switch even halfway through a case. Each version has different suspects, a different answer and its own saved time, moves and notes. **Record** shows your progress. After five solves at a level without hints or checks (including past dailies and practice), the game offers a harder case to try once. Choose **Keep Easy and stop suggestions** to stay on Easy without another invitation for that level. To show invitations again, turn **Level suggestions** off and back on in Settings. After finishing a one-off daily, you can keep that level or leave your usual choice in place. From a harder daily, the case menu can take you to the next easier version and keep your draft.
 
 ## How to solve a case
 
@@ -19,9 +19,9 @@ A guest has been murdered. Rebuild the last moment before the crime. Tap a portr
 1. Place one guest in each row and each column. Furniture blocks its square, even a chair. On an Easy daily, try the guest selected for you first. Their own clues fit just one square.
 2. Thick lines mark the walls. “Beside” means one square up, down, left or right, in the same room. “In a room with” can be anywhere in that room.
 3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
-4. Use the two-person rule while you solve. Only the murderer shares the diamond-shaped victim’s room. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer.
+4. Use the two-person rule while you solve. Only the murderer shares the diamond-shaped victim’s room. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer. We check the placements and the suspect together. Open **Check my placements** for a separate mistake check.
 
-Open **How to play** from Today or a case menu. In **Basics**, tap **Try two deductions** for two short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns.
+Open **How to play** from Today or a case menu. In **Basics**, tap **Try three deductions** for three short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns. The final example uses three guests and three columns.
 
 ### Which squares are beside the lamp?
 
@@ -41,10 +41,10 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - **Auto-X** adds light crosses to the rest of the row and column when you place a guest. Move the guest and those crosses follow. Switch this off in the case menu or Settings. It never erases your marks.
 - **Cross** rules out one square. You can also hold an empty square. Repeat to remove the cross. A guest can temporarily cover a manual cross. It returns when you move the guest.
 - **Note** adds a possible guest to a square. Select a portrait and tap the square. Add several initials if you like. Crosses and guests cover notes temporarily. Moving the guest or removing the cross brings the notes back. Erase clears the square. Hold a note or guest to magnify that square and read all the names and statements.
-- **Pin** keeps the current statement visible while you select another guest.
+- **Pin** keeps the current statement visible while you select another guest. Pin a new statement to replace it.
 - **The eye** outlines rooms with solid lines. Dashed lines mark individual squares, such as an object or a guest you’ve placed. The magnifying glass next to a room clue zooms to that room. The small map shows which part of the plan you’re viewing. Tap **Fit** to return to the whole plan.
 - **Check** flags misplaced guests and warns about blocking crosses. Flags stay on uncorrected placements. A warning on a board with just one cross tells you that square is needed.
-- **Review my crosses** lifts visible manual crosses in one move. People and notes stay put. Tap **Undo** to bring your crosses back. A warning that two people share a row or column never counts as help.
+- Tap **Review** beside a warning or **Review my crosses** in a hint to lift visible manual crosses in one move. People and notes stay put. Tap **Undo** to bring your crosses back. Matching arrows point out both guests if they share a row or column. That warning never counts as help.
 - **Hint** starts with a nudge. Ask for an explanation or reveal one square, then place the guest yourself.
 - **Check every alternative** shows longer proofs. Tap the trial number to choose a possibility. **Skip to contradiction** jumps to the step where an assumption breaks a rule.
 - **Pause** stops the timer. The game also pauses when you switch apps. **Focus mode** hides the timer.
@@ -53,7 +53,7 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 
 **Mini cases** use the same rules on a 4 × 4 plan. Each of the six chapters introduces another kind of deduction.
 
-**Spot the lie** has different rules. Tap the lightbulb for a starting hint at any time. One of the guests shown stole something. Exactly one statement is false. Choose a suspected liar, then a thief. Tap **Confirm** to check both choices together. You can change either one before you submit. You can choose the same guest for both. **Test a theory** saves your true and false marks for each suspect, so you can compare ideas. In later cases, a witness being “right” means their claim is true if your chosen suspect is the thief. An “if” statement is false only when the first part is true and the second part is false.
+**Spot the lie** has different rules. Tap the lightbulb for a starting hint at any time. One of the guests shown stole something. A **Confirmed fact** is always true. Exactly one guest statement is false. Choose a suspected liar, then a thief. Tap **Confirm** to check both choices together. You can change either one before you submit. You can choose the same guest for both. **Test a theory** saves your true and false marks for each suspect, so you can compare ideas. In later cases, a witness being “right” means their claim is true if your chosen suspect is the thief. An “if” statement is false only when the first part is true and the second part is false.
 
 **Partners in crime** has two thieves and one liar in each of 24 cases. Open **Spot the lie** and use the picker at the top right. Tap **Thieves** to select two guests and **Liar** to pick the person who lied. One guest can have both roles. Use **Test this pair** to mark each statement true or false. Switch pairs and return to compare your marks. Each pair has its own notes.
 
@@ -67,7 +67,7 @@ Open **Record** to see your run and your progress at each level. Tap an exhibit 
 
 The game works offline. To open today’s case from your Home Screen, add the Pocket Whodunit widget. iOS schedules widget updates, so a recent change may take a little while to appear. Tap the widget to open the current day.
 
-Asking for hints or a mistake check keeps your streak and unlocks intact. Only solves without that help can set a new best time. Finish the correct grid before midnight and you have ten minutes to name the murderer. A tap on **Solve** before midnight restarts those ten minutes. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case.
+Asking for hints or a mistake check keeps your streak and unlocks intact. Only solves without that help can set a new best time. If the grid is correct before midnight, you have until ten past midnight to name the murderer. This also works if you return through the calendar. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case.
 
 ## Share a win
 
@@ -85,7 +85,7 @@ Saves stay on the device. Deleting the app and its data removes your progress. U
 
 ## Comfortable play
 
-Turn on **Confirm each move** for a preview, **Initials only** for simpler tokens or **Focus mode** to hide the timer. Sound is optional and starts off. Adjust text size and VoiceOver in iOS Settings. In a large case, pinch to zoom or open the case menu and choose **Choose square** to use larger targets. At accessibility text sizes, tap the active statement to read it in full. If you scroll past your selected guest, use the button with their name to return to them. Use **Square** in the toolbar for larger targets. Pick the row, then a square, and confirm at the bottom of the screen.
+Turn on **Confirm each move** for a preview, **Initials only** for simpler tokens or **Focus mode** to hide the timer. Sound is optional and starts off. Adjust text size and VoiceOver in iOS Settings. Pinch to zoom. For larger buttons, tap **Square**, pick the row and column and check the square before you confirm. At accessibility text sizes, tap the active statement to read it in full. If you scroll past your selected guest, use the button with their name to return to them.
 
 ## Get help
 
