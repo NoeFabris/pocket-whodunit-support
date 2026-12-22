@@ -14,9 +14,9 @@ The game remembers your level. Change it whenever you like, even halfway through
 
 A guest has been murdered. Rebuild the last moment before the crime. Tap a portrait to read the guest’s statement, then tap an empty square to place them. Everyone tells the truth, including the victim.
 
-1. Place one guest in each row and each column. Furniture blocks a square.
+1. Place one guest in each row and each column. Furniture blocks its square, even a chair. On Easy, try the guest selected for you first. Their own clues fit just one square.
 2. Thick lines mark the walls. “Beside” means one square up, down, left or right, in the same room. “In a room with” can be anywhere in that room.
-3. Row and column clues compare only the named direction. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
+3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
 4. Use the two-person rule while you solve. Only the murderer shares the diamond-shaped victim’s room. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer.
 
 ### Which squares are beside the lamp?
