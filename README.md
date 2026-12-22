@@ -38,7 +38,7 @@ Every date offers four different boards, all open from the start. Each step intr
 
 **Ready for more?** After five solves at a level without hints or checks, the game can suggest a harder case. Past dailies and practice count too. Looking at a level never uses up an offer. The first mark in a fresh trial starts the five-win break. Finish the trial and choose whether to keep the new level. If you stay at your usual level, the game can suggest another trial after five more independent solves. The game never moves you up on its own.
 
-**Happy on Easy?** Choose **Keep Easy and stop suggestions** to stay there without another invitation for that level. To see invitations again, turn **Level suggestions** off and back on in Settings. **Record** shows your progress.
+**Happy on Easy?** Choose **Keep Easy and stop suggestions** to stay there without another invitation for that level. To see them again, open **Settings**. Under **Daily level**, tap **Restore** beside the level you stopped. Turning **Level suggestions** off and back on restores all levels. **Record** shows your progress.
 
 ## How to solve a case
 
@@ -143,6 +143,8 @@ Open a solved floor plan and tap **Share**. Preview the illustrated case card an
 **Looking without making a mark?** The timer keeps your thinking time. Just looking won’t put a case on the unfinished list. Unless Focus mode is on, the daily card shows how long you spent reading.
 
 **The game says your moves are only in memory?** Keep the app installed. Free some space, return to Today and tap **Retry**. The game also tries to save again when it becomes active.
+
+If a backup is available but its main save can’t open yet, the game keeps the backup separate. Tap **Retry** or **Check for saved drafts** on Today. When both saves are available you can compare them.
 
 **Missing a draft?**
 
