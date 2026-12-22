@@ -10,7 +10,7 @@
 
 Choose **Easy**, **Medium**, **Hard** or **Expert** above Play. Start on Easy for shorter deductions. Harder boards ask you to connect several statements, sometimes on the same size grid.
 
-The game remembers your level. Change it whenever you like, even halfway through a case. Each version has different suspects, a different answer and its own saved time, moves and notes. **Record** shows your progress. After five solves at a level without hints or checks, the game offers a harder case to try once. Choose **Keep Easy and stop suggestions** to stay on Easy without another invitation for that level. You can turn off **Level suggestions** in Settings. From a harder daily, the case menu can take you to the next easier version and keep your draft.
+The game remembers your level. Tap **Your level** to open the choices. **Play once** opens a different version without changing tomorrow’s level. **Make my level** changes your usual version. You can switch even halfway through a case. Each version has different suspects, a different answer and its own saved time, moves and notes. **Record** shows your progress. After five solves at a level without hints or checks, the game offers a harder case to try once. Choose **Keep Easy and stop suggestions** to stay on Easy without another invitation for that level. You can turn off **Level suggestions** in Settings. From a harder daily, the case menu can take you to the next easier version and keep your draft.
 
 ## How to solve a case
 
@@ -20,6 +20,8 @@ A guest has been murdered. Rebuild the last moment before the crime. Tap a portr
 2. Thick lines mark the walls. “Beside” means one square up, down, left or right, in the same room. “In a room with” can be anywhere in that room.
 3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
 4. Use the two-person rule while you solve. Only the murderer shares the diamond-shaped victim’s room. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer.
+
+Open **How to play** from Today or a case menu, then tap **Try two deductions** for two short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns.
 
 ### Which squares are beside the lamp?
 
@@ -41,15 +43,15 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - **Note** adds a possible guest to a square. Select a portrait and tap the square. Add several initials if you like. Crosses and guests cover notes temporarily. Moving the guest or removing the cross brings the notes back. Erase clears the square. Hold a note or guest to magnify that square and read all the names and statements.
 - **Pin** keeps the current statement visible while you select another guest.
 - **The eye** outlines rooms with solid lines. Dashed lines mark individual squares, such as an object or a guest you’ve placed. The magnifying glass next to a room clue zooms to that room. The small map shows which part of the plan you’re viewing. Tap **Fit** to return to the whole plan.
-- **Check** flags misplaced guests and warns if a manual cross is blocking progress. It doesn’t identify individual crosses or give a count. Flags stay on uncorrected placements. **Review my crosses** lets you lift all your visible manual crosses in one move. People and pencil notes stay on the plan. Use Undo to put the crosses back. A clash in a row or column is always a free reminder of the rule.
-- **Hint** gives a nudge. Ask for an explanation or reveal the next square. The diagrams show what changes at each step. On a longer deduction, **Check every alternative** lets you step through the rejected possibilities. In a long trial, **Skip to contradiction** takes you straight to the point where the assumption breaks a rule. Tap the highlighted square yourself to place the guest.
+- **Check** flags misplaced guests and warns if a manual cross is blocking progress. It doesn’t mark individual crosses or give a count. If you’ve drawn only one cross, a warning tells you that square is needed. Flags stay on uncorrected placements. **Review my crosses** lets you lift all your visible manual crosses in one move. People and pencil notes stay on the plan. Use Undo to put the crosses back. A clash in a row or column is always a free reminder of the rule.
+- **Hint** gives a nudge. Ask for an explanation or reveal the next square. The diagrams show what changes at each step. On a longer deduction, **Check every alternative** lets you step through the rejected possibilities. In a long trial, **Skip to contradiction** takes you straight to the point where the assumption breaks a rule. Tap the trial number at the top to jump to another possibility. Tap the highlighted square yourself to place the guest.
 - **Pause** stops the timer. The game also pauses when you switch apps. **Focus mode** hides the timer.
 
 ## Other ways to play
 
 **Mini cases** use the same rules on a 4 × 4 plan. Each of the six chapters introduces another kind of deduction.
 
-**Spot the lie** has different rules. One of the guests shown stole something. Exactly one statement is false. Choose a suspected liar, then a thief. Tap **Confirm** to check both choices together. You can change either one before you submit. You can choose the same guest for both. **Test a theory** saves your true and false marks for each suspect, so you can compare ideas. In later cases, a witness being “right” means their claim is true if your chosen suspect is the thief. An “if” statement is false only when the first part is true and the second part is false.
+**Spot the lie** has different rules. Tap the lightbulb for a starting hint at any time. One of the guests shown stole something. Exactly one statement is false. Choose a suspected liar, then a thief. Tap **Confirm** to check both choices together. You can change either one before you submit. You can choose the same guest for both. **Test a theory** saves your true and false marks for each suspect, so you can compare ideas. In later cases, a witness being “right” means their claim is true if your chosen suspect is the thief. An “if” statement is false only when the first part is true and the second part is false.
 
 **Partners in crime** has two thieves and one liar in each of 24 cases. Open **Spot the lie** and use the picker at the top right. Tap **Thieves** to select two guests and **Liar** to pick the person who lied. One guest can have both roles. Use **Test this pair** to mark each statement true or false. Switch pairs and return to compare your marks. Each pair has its own notes.
 
@@ -61,7 +63,7 @@ A new case opens at local midnight. Finishing any one daily board on its date ea
 
 The game works offline. To open today’s case from your Home Screen, add the Pocket Whodunit widget. iOS schedules widget updates, so a recent change may take a little while to appear. Tap the widget to open the current day.
 
-Asking for hints or a mistake check keeps your streak and unlocks intact. Only solves without that help can set a new best time. If you tap **Solve** on a correct grid before midnight, you have ten minutes from that tap to name the murderer and keep that day’s credit. An older case still counts towards your overall record. To earn credit for the new day, play its case.
+Asking for hints or a mistake check keeps your streak and unlocks intact. Only solves without that help can set a new best time. Finish the correct grid before midnight and you have ten minutes to name the murderer. A tap on **Solve** before midnight restarts those ten minutes. Moving a person ends that window. Changing a pencil note or a cross leaves it intact. An older case still counts towards your overall record. To earn credit for the new day, play its case.
 
 ## Troubleshooting
 
