@@ -11,7 +11,7 @@ No account is required. There are no ads, tracking services or analytics tools. 
 
 ## Local storage
 
-The game stores settings, boards, notes, move history, times, completed cases, streaks, exhibits and chapter progress on this device. It uses the local date to choose the daily case. The game keeps alternate drafts in case of a save conflict and an extra copy of story and theft milestones in local app storage.
+The game stores settings, boards, notes, move history, times, completed cases, streaks, exhibits, chapter progress and theories you tried in the theft games on this device. It uses the local date to choose the daily case. The game keeps alternate drafts in case of a save conflict and an extra copy of story and theft milestones in local app storage.
 
 The widget uses its own bundled list of titles and art. The app shares a small status summary with its own widget through storage on your device. This contains the date, chosen daily level, the number of guests placed, total guests, whether you started or finished that board, whether you earned today’s streak credit and the length of your streak. The widget receives no guest positions, answers or move history. The summary does not go to the developer or to a server.
 

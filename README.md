@@ -10,7 +10,16 @@
 
 ## Choose your daily level
 
-Start on **Easy** for a direct first move. The selected guest’s clues fit just one square. At harder levels, you’ll need to connect several statements, sometimes on the same size grid. All four levels are open from day one.
+The current guide covers the new floor plans with playable furniture. If you have an earlier test build that blocks chairs, keep it installed and update in place when an update is available. Your existing moves and progress will carry over.
+
+Every date offers four different boards, all open from the start. You can spot a change in difficulty even when the boards are the same size.
+
+| Choose | What to expect |
+| --- | --- |
+| **Easy** | The first statement fits just one square. Every placement gives you a direct way to place someone else. The victim goes last. |
+| **Medium** | Combine statements and compare the available rows or columns. |
+| **Hard** | Follow longer chains and look for guests who need the same small group of rows or columns. |
+| **Expert** | Work through overlapping groups. Test which possibilities force another guest out. |
 
 1. To set your usual level, tap **Easy**, **Medium**, **Hard** or **Expert** above Play. Tomorrow’s case will open at the level you chose.
 2. To try another level just for today, tap **Your level**, then **Play once** beside the level you want. Tap **Make my level** if you want to keep a change.
@@ -22,12 +31,14 @@ Start on **Easy** for a direct first move. The selected guest’s clues fit just
 
 ## How to solve a case
 
-A guest has been murdered. Rebuild the last moment before the crime. Tap a portrait to read the guest’s statement, then tap an empty square to place them. On a floor plan everyone tells the truth, including the victim. A clue that says “or” allows either option or both.
+Place each guest, including the victim, once on the floor plan. Every row and every column must hold exactly one person. The diamond marks the victim. All the statements on the plan are true, including any evidence about the victim. Use every sentence. “Or” allows either option or both.
 
-1. Place one guest in each row and each column. Furniture blocks its square, even a chair. On an Easy daily, try the guest selected for you first. Their own clues fit just one square.
-2. Thick lines mark the walls. “Beside” means one square up, down, left or right, in the same room. “In a room with” can be anywhere in that room.
+1. **Look for the hollow ring.** You can sit in a **chair**, lie on a **bed**, or stand on a **rug**. Tap the object itself to place a guest there. You can also use bare floor. A cabinet, vase, lamp, desk, clock or plant blocks its square. **Key** shows the objects and room numbers.
+2. **Check the walls.** “On” means the object’s own square. “Beside” means one square up, down, left or right in the same room. A chair across a wall doesn’t count. “In a room with” can be anywhere in that room, including on the object if it can hold a guest.
 3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
 4. Use the two-person rule while you solve. Only the murderer shares the diamond-shaped victim’s room. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap it and name the killer. We check the placements and the suspect together. Open **Check my placements** for a separate mistake check.
+
+On Easy, start with the selected guest. The game can select the next useful statement after you make a placement. Turn this off with **Next clue on Easy** in the case menu or Settings. The victim has no statement on Easy. Use the intersection of the remaining row and column. In harder cases, read the victim’s evidence along with the other clues.
 
 Open **How to play** from Today or a case menu. In **Basics**, tap **Try three deductions** for three short examples with no timer. If two guests must occupy columns B and D, those columns are reserved. The same logic works if two rows must use those columns. The final example uses three guests and three columns.
 
@@ -53,17 +64,27 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - **The eye** outlines rooms with solid lines. Dashed lines mark individual squares, such as an object or a guest you’ve placed. The magnifying glass next to a room clue zooms to that room. The small map shows which part of the plan you’re viewing. Tap **Fit** to return to the whole plan.
 - **Check** flags misplaced guests and warns about blocking crosses. Flags stay on uncorrected placements. A warning on a board with just one cross tells you that square is needed.
 - Tap **Review** beside a warning or **Review my crosses** in a hint to lift visible manual crosses in one move. People and notes stay put. Tap **Undo** to bring your crosses back. Matching arrows point out both guests if they share a row or column. That warning never counts as help.
+- **Possible squares.** Tap a statement, then **Show possible squares**. A temporary plan shows where this guest could fit, using just the statement and your placements. If a clue refers to someone still unplaced, their position may narrow the options later. The plan ignores pencil notes and crosses. This counts as a hint and leaves your board unchanged.
 - **Hint** starts with a nudge. Ask for an explanation or reveal one square, then place the guest yourself.
 - **Check every alternative** shows longer proofs. Tap the trial number to choose a possibility. **Skip to contradiction** jumps to the step where an assumption breaks a rule.
 - **Pause** stops the timer. The game also pauses when you switch apps. **Focus mode** hides the timer.
 
 ## Other ways to play
 
-**Mini cases** use the same rules on a 4 × 4 plan. Each of the six chapters introduces another kind of deduction.
+**Mini cases** use the Easy rules on a 4 × 4 plan. Each set of twenty practises a skill. Try sitting on furniture, checking neighbouring objects, tracing room boundaries, reading lines and edges, connecting guests, then testing alternatives.
 
-**Spot the lie** has different rules. Tap the lightbulb for a starting hint at any time. One of the guests shown stole something. A **Confirmed fact** is always true. Exactly one guest statement is false. Choose a suspected liar, then a thief. Tap **Confirm** to check both choices together. You can change either one before you submit. You can choose the same guest for both. **Test a theory** saves your true and false marks for each suspect, so you can compare ideas. After solving, choose **Follow the deduction** to check every possible suspect against each statement. In later cases, a witness being “right” means their claim is true if your chosen suspect is the thief. An “if” statement is false only when the first part is true and the second part is false. Use **Try an “if” statement** to practise with a key and gloves.
+**Spot the lie** has one thief and exactly one false statement. A **Confirmed fact** is always true. Choose the liar, then the thief. The same guest can be both. Tap **Confirm** to check the two together.
 
-**Partners in crime** has two thieves and one liar in each of 24 cases. Open **Spot the lie** and use the picker at the top right. Tap **Thieves** to select two guests and **Liar** to pick the person who lied. One guest can have both roles. Use **Test this pair** to mark each statement true or false. Mark two statements false to **Set aside** a pair provisionally. **Your notes** lets you switch between pairs and pick up where you left off. The marks are yours. To verify a theory, complete every statement and tap **Check my marks**. If you get stuck, open the first hint and tap **Which witness first?**
+- Use the lightbulb to ask for a starting hint. Ask for a second hint for a more specific suggestion.
+- **Test a theory** saves your marks for each suspect separately. Mark the statements as true or false under one assumption. Check a complete page. If it fits, **Use this theory** transfers your choices. You still decide whether to confirm.
+- An “if” claim fails only when the first part holds and the second part fails. If someone says “If Elsie is right, so is Mae”, first test Elsie’s claim. If she’s right, Mae must also be right. If she’s wrong, that particular condition doesn’t apply.
+- After solving, open **Follow the deduction**. Compare any suspect with the answer to see which statements fit that choice and why.
+
+**Partners in crime** has two thieves and one liar in each of 24 cases. Open **Spot the lie** and use the picker at the top right. Tap **Thieves** to select two guests and **Liar** to choose who lied. One thief can also be the liar.
+
+- **Test this pair** opens a fresh page for each pair. With two false marks you can provisionally **Set aside** an unfinished page. **Your notes** lets you return to it. The game has yet to verify those marks.
+- Complete all the statements, then tap **Check my marks**. The game checks the entire page. Changing a mark invalidates its previous result.
+- Need a lead? Open the first hint, then **Which witness first?**
 
 **The Missing Codicil** is a five-chapter mystery. Finish one case to open the first chapter. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show me why** to see which clue doesn’t fit. Tap a position to change it or swap two guests. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
 
