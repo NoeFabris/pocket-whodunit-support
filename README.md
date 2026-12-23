@@ -6,7 +6,7 @@
 
 [Choose a level](#choose-your-daily-level) · [Rules](#how-to-solve-a-case) · [Tools](#tools-for-tricky-grids) · [Other games](#other-ways-to-play)
 
-[Streaks](#streaks-and-progress) · [Widget](#add-the-home-screen-widget) · [Share a win](#share-a-win) · [Comfortable play](#comfortable-play) · [Troubleshooting](#troubleshooting) · [Get help](#get-help)
+[Streaks](#streaks-and-progress) · [Home Screen](#add-the-home-screen-widget) · [Lock Screen](#add-the-lock-screen-widget) · [Share a win](#share-a-win) · [Comfortable play](#comfortable-play) · [Troubleshooting](#troubleshooting) · [Get help](#get-help)
 
 ## Choose your daily level
 
@@ -39,7 +39,7 @@ Each day opens four different boards at local midnight. You can choose any level
 
 You have two options.
 
-- **Try it for one Mini.** Leave **Next clue on Easy** and **Level suggestions** on. After your third or fourth Easy solve without hints or checks in a daily, archive or practice case, look for **Try a 4 × 4 Mini**. The offer needs a Mini you haven’t opened. During that exercise you choose each guest, even if you usually use **Next guest**. For a suggestion, open the Case menu and use **Next clue for this Mini**. Your usual settings stay the same.
+- **Try it for one Mini.** Keep **Easy** as your everyday level and leave **Next clue on Easy** and **Level suggestions** on. After your third or fourth Easy solve without hints or checks on a daily, archive or practice board, look for **Try a 4 × 4 Mini**. Keep Easy invitations enabled. You need a Mini from 81 to 100 that you haven’t opened. If you finish an older daily while today’s Easy case is unfinished, the result offers today’s case first. In the optional Mini you choose every guest, even if you usually use **Next guest**. For help, use **Next clue for this Mini** in the Case menu.
 - **Choose for yourself every time.** Switch off both **Next clue on Easy** and **Next guest** in Play settings. You can still open any Mini from **Games**.
 
 </details>
@@ -221,7 +221,7 @@ In Minis **81–120**, tap the guest you want to start with. To get help choosin
 <details>
 <summary><strong>The Missing Codicil · chapter unlocks and seating</strong></summary>
 
-**The Missing Codicil** is a five-chapter mystery. Finish one case outside the tutorial to open chapter one. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues.
+**The Missing Codicil** is a five-chapter mystery. Finish one case outside the tutorial to open chapter one. Further chapters require 3, 5, 8 and 12 solves. Complete each chapter before starting the next. Arrange three to five people using the clues.
 
 - Tap an empty place, then choose a name. Start anywhere, even at the end. Choosing a name without selecting a place fills the next gap.
 - To move a person, tap their occupied place and then a destination. Tap two occupied places to swap them. To free a place, select it and tap **Lift**. Tap a selected place again to cancel.
@@ -260,6 +260,10 @@ Asking for hints or a mistake check keeps your streak and unlocks intact. To set
 
 Tap the widget to open today’s case at your usual level. The game and widget work offline. iOS can take a while to show a recent move. [Apple’s illustrated widget guide](https://support.apple.com/en-us/118610) shows the steps.
 
+### Add the Lock Screen widget
+
+With your iPhone unlocked, hold the Lock Screen. Choose **Customise** or **Customize**, then **Lock Screen**. Tap the area below the clock and choose **Pocket Whodunit**. Add the rectangular **Today’s case** widget, close the chooser and tap **Done**. It can show progress and streaks to someone looking at your locked screen.
+
 ## Share a win
 
 In either theft game, **Share without spoilers** shares the case number and a success message. On a solved floor plan, both the image and the exact text line are available to preview before you share.
@@ -271,6 +275,8 @@ Open a solved floor plan and tap **Share**. Preview the illustrated case card an
 Turn on **Confirm each move** for a preview, **Simple pieces** for flat letters and high-contrast objects or **Focus mode** to hide the timer. Sound is optional and starts off. Adjust text size and VoiceOver in iOS Settings. Pinch to zoom. For larger buttons, tap **Square**, pick the row and column and check the square before you confirm. At accessibility text sizes, tap **Clue** for the full statement. **All clues** lets you read the complete list. If you scroll past your selected guest, use the button with their name to return to them.
 
 ## Get help
+
+What made a case fun, confusing or worth playing again? We welcome a note about the game, including features you’d like or ways you’d like to support it. Feedback is optional.
 
 In the game, open **Settings**, then **Help and contact** to return here. For offline help, choose **How to play**.
 
