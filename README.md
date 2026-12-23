@@ -121,7 +121,7 @@ Open **Games** for the shorter cases, thefts and chapters. Use **Practice** at t
 
 In **Archive**, **In progress** finds every unfinished plan you’ve marked, including boards hidden from Today. You can search for a case by title, number or date. Try “19 Dec” or “Case 19”.
 
-**Lost & found** lets you choose a theft by its missing object. Open it in **Games** or **Record**. Use the arrows or the drawer menu to move between the eight collections. Tap an object to play its case. A tick means you’ve already returned it. Tapping a returned object opens the solution. The same cases count here and in the two theft games, so your previous solves carry over.
+**Lost & found** lets you choose a theft by its missing object. Open it in **Games** or **Record**. Use the arrows or the drawer menu to move between the eight collections. Tap an object to play its case. A bookmark and **Resume** show where you have work in progress. A tick means you’ve already returned it. Tapping a returned object opens the solution. The same cases count here and in the two theft games, so your previous solves carry over.
 
 **Mini cases** use the Easy rules on a 4 × 4 plan. Each set of twenty practises a skill. Try sitting on furniture, checking neighbouring objects, tracing room boundaries, reading lines and edges, connecting guests, then testing alternatives.
 
@@ -135,23 +135,31 @@ In Minis **81–120**, tap the guest you want to start with. To get help choosin
 
 - Use the lightbulb to ask for a starting hint. Ask for a second hint for a more specific suggestion.
 - **Test a theory** saves your marks for each suspect separately. Mark the statements as true or false under one assumption. Tap a selected mark again to clear it. With two false marks, tap **Check two false marks**. With more, **Choose two false marks** lets you check just those two. Two verified lies rule out the suspect. Your other marks stay unchecked. To prove the suspect fits, check a complete page. If it fits, **Use this theory** transfers your choices. You still decide whether to confirm.
-- Need help with a checked page? Choose **Explain one incorrect mark**. You’ll see one statement and why it would be true or false. Your pencil marks stay put.
+- On a page that needs a correction, the help button asks about the person you’re testing. For a fuller explanation, choose **Explain one incorrect mark**. You’ll see one statement and why it would be true or false. Your pencil marks stay put.
 - An “if” claim fails only when the first part holds and the second part fails. If someone says “If Elsie is right, so is Mae”, first test Elsie’s claim. If she’s right, Mae must also be right. If she’s wrong, that particular condition doesn’t apply.
 - “One or the other, but not both” needs exactly one true detail. In the practice example, change the facts and predict whether the statement is true or false.
-- After solving, open **Follow the deduction**. Compare any suspect with the answer to see which statements fit that choice and why.
+- After solving, open **Follow the deduction**. Pick a suspect to compare your saved marks with each statement under that theory. A mark can make sense for the wrong suspect. Open any earlier accusation to see what ruled it out. **Work it out again** gives you fresh pages for practice and leaves your saved marks alone.
 
 **Partners in crime** has two thieves and one liar in each of 24 cases. Choose **Games**, then **Partners in crime**. Tap **Thieves** to select two guests and **Liar** to choose who lied. Tap **Submit accusation** to check your final answer. One thief can also be the liar.
 
 - Use a star to mark a witness you trust. It’s your working note and you can still choose that person as the liar.
 - **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Notes** keeps it separate from checked pages. The game has yet to verify those marks.
 - Mark two statements false and tap **Verify two lies**. If you marked more than two false, tap **Choose two** first. Two verified lies rule out the pair, even if the other rows are blank. Tap a selected mark again to clear it. **See both claims** explains the result. If the check fails, **Explain one incorrect mark** lets you examine one row.
-- To confirm a possible solution, complete the statements and tap **Check my marks**. The game checks the entire page, even if you’ve already proved two lies. Correcting another row leaves those two verified statements in place. If a page shows **Needs recheck**, change a mark before testing again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
-- Need a lead? Open the first hint, then **Try an assumption**. Tap **Example** for practice statements. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
+- To confirm a possible solution, complete the statements and tap **Check my marks**. The game checks the entire page, even if you’ve already proved two lies. You can also make these checks in the other order. If another mark needs correcting, verifying two lies keeps that warning. Correcting the other mark leaves your two verified statements in place. If a page shows **Needs recheck**, change a mark before testing again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
+- Need a lead? Open the first hint, then **Try an assumption**. Tap **Example**, then **Choose a statement** to try a particular rule. From **Explain one incorrect mark**, tap **Practise this rule** to try the same wording with different people. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
 - After solving, read the confession to find out why the witness lied. The explanation quotes the witnesses as you work through the evidence. Tap **Inspect any pair** to compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
 
-**The Missing Codicil** is a five-chapter mystery. Finish one case outside the tutorial to open chapter one. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues. After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit. Tap two names to swap their places. Tap the first name again to cancel. **Undo** reverses a move even after you close the case. On a draft from an earlier version without a move history, **Remove last** takes the last guest out of the line. Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
+**The Missing Codicil** is a five-chapter mystery. Finish one case outside the tutorial to open chapter one. Further chapters open after 3, 5, 8 and 12 solves. Arrange three to five people using the clues.
 
-After chapter four, look for **Sixpence in the hat**. You can try this extra deduction before moving on, or return later. Solving it marks it complete. Revealing the answer leaves it open to solve yourself. You can replay it without changing your chapter progress.
+- Tap an empty place, then choose a name. Start anywhere, even at the end. Choosing a name without selecting a place fills the next gap.
+- To move a person, tap their occupied place and then a destination. Tap two occupied places to swap them. To free a place, select it and tap **Lift**. Tap a selected place again to cancel.
+- **Undo** reverses one move, even after you close the case. On an older draft without a move history, **Remove last** takes the last guest out of the line.
+- Your gaps and the last hint you opened stay with the chapter. **Start over** clears the order, undo history and hints after you confirm. It keeps your earlier attempts.
+- After an incorrect attempt, tap **Show the first conflict** to see the first clue that doesn’t fit.
+
+Confirm the full order to open the next available chapter. Grids at any level, mini cases and thefts all count. Finish chapter five to open the bonus seating mystery.
+
+After chapter four, look for **Sixpence in the hat**. Choose a recipient, then tap the button with their name to give them the coin. You can change your mind before you confirm. Solving it marks it complete. Revealing the answer leaves it open to solve yourself. You can replay it without changing your chapter progress.
 
 If you already tried an order, the game remembers it. After you solve the chapter, tap **Review last attempt** to see where the two orders diverged. This works at the final table too.
 
