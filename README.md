@@ -28,11 +28,13 @@ Every date offers four different boards, all open from the start. Each step intr
 | **Easy** | One starting statement fits just one square. Every placement gives you a direct way to place someone else. The victim goes last. |
 | **Medium** | Combine statements and compare the available rows or columns. |
 | **Hard** | Look for a pair of guests or lines that rule out squares elsewhere. |
-| **Expert** | Combine three guests or lines. Work out which other squares they rule out. |
+| **Expert** | Link three guests or lines. If trying a square leaves someone with nowhere to go, you can rule it out. |
 
 1. On Today, tap **Easy**, **Medium**, **Hard** or **Expert**. Tomorrow’s case will open at the level you chose. After a change you can tap **Undo** above the level buttons to go straight back.
 2. For a single case, tap **Try once**, then **Play once** beside the level you want. With larger accessibility text, open **Daily level** to see both choices. Tap **Make my level** if you want to keep a change. In **Record** this option is called **Set as daily**.
 3. Come back to your original level at any time. It keeps its own board, time and notes. On harder dailies you can step down from the case menu if the next easier edition is still unsolved. Your harder draft stays saved.
+
+**Want to pick the next guest yourself?** Switch off **Next clue on Easy** and **Next guest** in Play settings. You can also try a short case without changing your preferences. After three or four Easy solves without hints or checks, look for **Try a 4 × 4 Mini** on the results page. You can still play at your usual level.
 
 **Curious about Medium?** In **Games**, open **Mini cases** and tap **Ready for Medium? Try a guided case**. You can also open **How to play**, then **Learn three Medium moves**. In this short exercise you use one person’s two possible seats to keep a whole column free, use the two-person room rule, then follow a link between two guests in both directions. You can practise as often as you want. It’s untimed and leaves your stats and daily choice unchanged.
 
@@ -75,7 +77,7 @@ Open **Settings** and choose **Replay guided case** to try the rules on a small 
 - **Note** adds a possible guest to a square. Select a guest’s letter and tap the square. Add several initials if you like. Crosses and guests cover notes temporarily. Moving the guest or removing the cross brings the notes back. Erase clears the square. Hold a note or guest to magnify that square and read all the names and statements.
 - When you tap a square occupied by another guest, the game asks before replacing them. **Undo** after a placement brings you back to the guest you moved.
 - **Pin** keeps the current statement visible while you select another guest. Pin a new statement to replace it.
-- **The eye** outlines rooms with solid lines. Dashed lines mark individual squares, such as an object or a guest you’ve placed. The magnifying glass next to a room clue zooms to that room. The small map shows which part of the plan you’re viewing. Tap **Fit** to return to the whole plan.
+- **The eye** outlines rooms with solid lines. Dashes mark individual squares, such as objects or guests you’ve placed. If a single outline would give away the first move, the game leaves it off. Tap the eye or choose **Highlight clue objects** to show it for that guest. The magnifying glass next to a room clue zooms to that room. The small map shows which part of the plan you’re viewing. Tap **Fit** to return to the whole plan.
 - If you put three people in the victim’s room, a message explains the rule right away. Move a piece or use **Undo**. You can keep playing and the warning doesn’t count as a hint.
 - **Check** flags misplaced guests and warns about blocking crosses. Flags stay on uncorrected placements. A warning on a board with just one cross tells you that square is needed.
 - Tap **Review** beside a warning or **Review my crosses** in a hint to lift visible manual crosses in one move. People and notes stay put. Tap **Undo** to bring your crosses back. Matching arrows point out both guests if they share a row or column. That warning never counts as help.
@@ -122,6 +124,8 @@ In **Archive**, **In progress** finds every unfinished plan you’ve marked, inc
 **Lost & found** lets you choose a theft by its missing object. Open it in **Games** or **Record**. Use the arrows or the drawer menu to move between the eight collections. Tap an object to play its case. A tick means you’ve already returned it. Tapping a returned object opens the solution. The same cases count here and in the two theft games, so your previous solves carry over.
 
 **Mini cases** use the Easy rules on a 4 × 4 plan. Each set of twenty practises a skill. Try sitting on furniture, checking neighbouring objects, tracing room boundaries, reading lines and edges, connecting guests, then testing alternatives.
+
+In Minis **81–120**, tap the guest you want to start with. To get help choosing, turn on **Next clue for this Mini** in the case menu. This switch resets when you leave. Your daily settings stay the same.
 
 **Medium on your own** is just under the guided lesson in **Mini cases**. Pick one of seven 5 × 5 plans. These are full Medium cases, starting with the shortest. A move here appears on the same board in Practice. Your usual level stays the same.
 
