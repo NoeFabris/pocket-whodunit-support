@@ -12,14 +12,7 @@
 
 - **Where did my draft go?** Open **Archive**, then **In progress**. Look under **Played** for an older daily. Reopening a hidden draft leaves it hidden until you make a move or choose **Show draft on Today** in the Case menu.
 - **Why can’t I use that square?** Bare floor, chairs, beds and rugs are playable. Tap the object itself to put a guest there. Other furniture blocks the square. Choose a guest before placing one. Tap **Square** for a closer look.
-- **Stuck on Hard?** Open the **Case menu** (•••) for an easier unsolved edition, or return to Today and choose **Try once**. Your harder board stays saved.
-
-**Using an earlier version?** Update in place to keep your local saves. Some controls have different names.
-
-- **Make my level** and **Set as daily** both mean **Use every day**.
-- If **Guide every move** is missing, **Next clue on Easy** keeps offering leads throughout the case.
-- In draft recovery, **Keep current** means **Hide the other draft**. The other file stays on your device.
-- On the widget, **Keep** means a daily win is still needed. **Today counted** means your streak is safe for today.
+- **Stuck on Hard?** Open the **Case menu** (•••) for an easier unsolved edition, or return to Today and choose **Try once**. With larger text, tap your current level to see those choices. Your harder board stays saved.
 
 ## Choose your daily level
 
@@ -46,7 +39,7 @@ All four levels open at local midnight. Your usual level stays the same unless y
 | **Expert** | Link three guests or lines. If trying a square leaves someone with nowhere to go, you can rule it out. |
 
 1. On Today, tap **Easy**, **Medium**, **Hard** or **Expert**. Tomorrow’s case will open at the level you chose. Use **Undo** to go back to your previous level. On larger text sizes, tap the current level to choose again.
-2. For a single case, tap **Try once**, then **Play once** beside the level you want. In **Today** or **Record**, tap **Use every day** in the level picker to keep a change. After you solve a case at a different level, the button includes its name, for example **Make Medium my daily level**.
+2. For a single case, tap **Try once**. With larger text, tap your current level instead. VoiceOver calls this button **Daily level**. Choose **Play once** beside a new level or **Resume** for an open case. In **Today** or **Record**, tap **Use every day** in the level picker to keep a change. After you solve a case at a different level, the button includes its name, for example **Make Medium my daily level**.
 3. Come back to your original level at any time. Each unfinished board keeps its own time and notes. On harder dailies you can step down from the **Case menu** (••• at the top right of a plan) if the next easier edition is still unsolved. Your harder draft stays saved.
 
 <details>
@@ -64,7 +57,7 @@ All four levels open at local midnight. Your usual level stays the same unless y
 
 Place each guest, including the victim, once on the floor plan. Every row and every column must hold exactly one person. The diamond marks the victim. The title and opening set the scene. All the statements on the guest cards are true, including any evidence about the victim. Use every sentence on the cards. “Or” allows either option or both.
 
-1. **Look for the hollow ring.** You can sit in a **chair**, lie on a **bed**, or stand on a **rug**. Tap the object itself to place a guest there. You can also use bare floor. A cabinet, vase, lamp, desk, clock or plant blocks its square. **Key** shows the objects and room numbers. Tap a room there to find it on the plan. If a wall turns a corner, tap **Square** and pick the row and column. The preview names the room, even for blocked objects and squares you can’t change with the current tool. Close it without confirming to leave the board as it was.
+1. **Look for the hollow ring.** You can sit in a **chair**, lie on a **bed**, or stand on a **rug**. Tap the object itself to place a guest there. A guest can use one even if their clue doesn’t mention it. Bare floor is open too. A cabinet, vase, lamp, desk, clock or plant blocks its square. **Key** shows the objects and room numbers. Tap a room there to find it on the plan. If a wall turns a corner, tap **Square** and pick the row and column. The preview names the room, even for blocked objects and squares you can’t change with the current tool. Close it without confirming to leave the board as it was.
 2. **Check the walls.** “On” means the object’s own square. “Beside” means one square up, down, left or right in the same room. You can sit on one chair beside a second chair. The chair you’re on and any chair across a wall don’t count. “In a room with” can be anywhere in that room, including on the object if it can hold a guest.
 3. Row and column clues compare only the named direction. Distances are exact. “Somewhere” allows any distance. If a guest was one row above someone, look one row up, in a different column. Walls don’t matter for that comparison.
 4. Use the two-person rule while you solve. Exactly two people are in the victim’s room, including the victim. The other is the murderer. Once both are there, nobody else can enter. Other rooms can have any number of guests. The **Check** button changes to **Solve** once everyone is on the plan. Tap **Solve**. If a row or column has two guests, or the victim has too few or too many companions, fix that first. Then name the killer. The game checks the plan and suspect together. For a separate mistake check, choose **Check my placements** before you accuse anyone.
@@ -156,7 +149,9 @@ Select a guest and tap their statement for a closer look. Choose a topic for mor
 
 ## After a solve
 
-Once you name the right person on a correct plan, the finished case keeps the guests’ positions and your time. Pencil marks, crosses and undo history are cleared. To revisit an older daily, open **Archive**, choose the day and level, then reopen the solved case. From **Case closed**, tap the finished model or the grid button for **Final plan**. The red figure and fallen ivory piece show who shared the room. Tap a square or choose a guest to see their position, room and original statement. The model and answers stay out of your share card.
+The opening tutorial is for practice. Finish a case after the tutorial to earn the **Room 12 key** and open the first chapter. A Mini counts for the key. Your daily streak needs a daily win.
+
+Once you name the right person on a correct plan, the finished case keeps the guests’ positions and your time. Pencil marks, crosses and undo history are cleared. To revisit an older daily, open **Archive**, choose the day and level, then reopen the solved case. From **Case closed**, tap the finished model or **Where everyone was** for **Final plan**. The red figure and fallen ivory piece show who shared the room. Tap a square or choose a guest to see their position, room and original statement. The model and answers stay out of your share card.
 
 ## Troubleshooting
 
@@ -241,7 +236,7 @@ In Minis **31–40**, **51–60** and **71–120**, you choose the first guest. 
 - **Test this pair** opens a fresh page for each pair. With two false marks you can **Set aside** a page. **Notes** keeps it separate from checked pages. The game has yet to verify those marks.
 - Mark two statements false, then tap **Check 2 marks**. If you marked more, tap **Choose two** first. Two verified lies rule out the pair. Tap the two reasons in the result to read them in full. VoiceOver calls that button **See both claims**. In the notebook you may see that wording on the button itself. Tap a selected mark again to clear it.
 - If a check fails, tap **Help**, then **Review the rules**. If you already proved two lies but another mark is wrong, the button reads **Fix marks**. This first step keeps your mistakes private. **Show one wrong mark** identifies a statement and **Explain this mark** tells you why it needs changing. The same sheet offers **Explain one wrong mark** as a shortcut. **Keep editing** closes it without revealing anything. The correction says whether it came from a check of two claims or the entire page.
-- To confirm a possible solution, complete the statements and tap **Check all 5 marks** or **Check all 6 marks**. The game checks the entire page, even if you’ve already proved two lies. You can also make these checks in the other order. If another mark needs correcting, verifying two lies keeps that warning. Correcting the other mark leaves your two verified statements in place. If the full page needs a recheck, change a mark before testing it again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
+- To confirm a possible solution, complete the statements and tap **Check all 5 marks** or **Check all 6 marks**. The shorter buttons say **Check all 5** or **Check all 6**. The game checks the entire page, even if you’ve already proved two lies. You can also make these checks in the other order. If another mark needs correcting, verifying two lies keeps that warning. Correcting the other mark leaves your two verified statements in place. If the full page needs a recheck, change a mark before testing it again. **Use this pair** fills in the two thieves and the liar for you to review. You still decide whether to confirm.
 - Need a lead? Open the first hint, then **Try an assumption**. After ruling out a pair you can see both the original strategy and a question about an open pair. Under **Practice**, choose **Practise this case’s rules** for a short sequence with a different pair, or **Choose a statement** for a particular rule. From **Explain one wrong mark**, tap **Practise this rule** to try the same wording with different people. Choose **Solve a short case** to compare all three pairs in a separate mystery. These exercises leave your marks untouched.
 - After solving, read the confession to find out why the witness lied. The explanation quotes the witnesses as you work through the evidence. Tap **Inspect any pair** to compare any pair with the evidence, your saved notes and your last attempt. You can read these pages without changing them.
 
@@ -291,7 +286,7 @@ If the grid is correct before midnight, you have until ten past midnight to name
 2. Tap **Edit**, then **Add Widget**. Search for **Pocket Whodunit**.
 3. Choose a size for **Today’s case**, tap **Add Widget**, then **Done**.
 
-Tap the widget to open today’s case at your usual level. The game and widget work offline. A flame with a tick means you’ve earned today’s streak credit, even if you’re playing another level. A clock on the flame means you can still earn it. iOS can take a while to show a recent move. [Apple’s illustrated widget guide](https://support.apple.com/en-us/118610) shows the steps.
+Tap the widget to open today’s case at your usual level. The game and widget work offline. **Keep your streak** or **Keep your 7-day streak** means you still need a daily win. The number depends on your own streak. **Streak earned** means you’ve already earned credit today, even if you’re playing another level. Where space is tight, a tick on the flame means earned and a clock means pending. iOS can take a while to show a recent move. [Apple’s illustrated widget guide](https://support.apple.com/en-us/118610) shows the steps.
 
 ### Add the Lock Screen widget
 
@@ -306,6 +301,13 @@ Open a solved floor plan and tap **Share**. Preview the illustrated case card an
 ## Comfortable play
 
 Turn on **Confirm each move** for a preview, **Simple pieces** for flat letters and high-contrast objects or **Focus mode** to hide the timer. Sound is optional and starts off. Adjust text size and VoiceOver in iOS Settings. Pinch to zoom. For larger buttons, tap **Square**, pick the row and column and check the square before you confirm. At accessibility text sizes, tap **Clue** for the full statement. **All clues** lets you read the complete list. If you scroll past your selected guest, use the button with their name to return to them.
+
+**Using an earlier version?** Update in place to keep your local saves. Some controls have different names.
+
+- **Make my level** and **Set as daily** both mean **Use every day**.
+- If **Guide every move** is missing, **Next clue on Easy** keeps offering leads throughout the case.
+- In draft recovery, **Keep current** means **Hide the other draft**. The other file stays on your device.
+- Older widgets may say **Today counted** for **Streak earned**.
 
 ## Get help
 
