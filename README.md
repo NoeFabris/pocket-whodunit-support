@@ -18,7 +18,7 @@
 
 ### Guided case
 
-The first time you play, **Solve my first case** opens a small guided mystery. Try putting Ada on a bed. You can undo it or move her straight to a chair. **Hint** gives a nudge first. **Reveal** shows the answer to that step. Found Theo’s bed or Rosa’s rug already? Select the guest, choose **Place** and tap the square. You can skip the pencil practice and still finish the case.
+The first time you play, **Solve my first case** opens a small guided mystery. To practise Undo, put Ada on the bed in the first row on purpose. Her clue calls for a chair. Tap Undo, then put her on the chair. You can also move her straight from the bed to the chair. **Hint** gives a nudge first. **Reveal** shows the answer to that step. Found Theo’s bed or Rosa’s rug already? Select the guest, choose **Place** and tap the square. You can skip the pencil practice and still finish the case.
 
 ### Your first daily
 
@@ -45,7 +45,7 @@ All four levels open at local midnight. Your usual level stays the same unless y
 <details>
 <summary><strong>How do I try Medium or stop level suggestions?</strong></summary>
 
-**Curious about Medium?** In **Games**, open **Mini cases** and tap the list icon at the top right (**Choose a theme** in VoiceOver). Choose **Practise Medium**. Tap **Ready for Medium? Try a guided case**. You can also open **How to play**, then **Learn three Medium moves**. In this short exercise you use one person’s two possible seats to keep a whole column free, use the two-person room rule, then follow a link between two guests in both directions. At the end, **See seven Medium cases** opens the practice list when you start from Today, Mini cases or How to play on Today. You can repeat the lesson as often as you want. It’s untimed and leaves your stats and daily choice unchanged.
+**Curious about Medium?** In **Games**, open **Mini cases** and tap the list icon at the top right (**Choose a theme** in VoiceOver). Choose **Practise Medium**, then **Medium lesson**. You can also open **How to play** and tap **Medium lesson** there. In this short exercise you use one person’s two possible seats to keep a whole column free, use the two-person room rule, then follow a link between two guests in both directions. At the end, **See seven Medium cases** opens the practice list. You can start the lesson from Mini cases, from How to play on Today or from an invitation to move up to Medium. You can do the lesson before trying a full case. Opening the practice list won’t use the invitation. You can repeat the lesson as often as you want. It’s untimed and leaves your stats and daily choice unchanged.
 
 **Ready for more?** After five solves at a level without hints or checks, the game can suggest a harder case. Past dailies and practice count too. Minis count for chapters, but they don’t count towards level invitations. Looking at a level never uses up an offer. For a break, tap **Not now**. An invitation for that level can return after five more solves without hints or checks. You can still pick any difficulty yourself. The first mark in a fresh trial starts the same five-win break. Finish the trial and choose whether to keep the new level. If you stay at your usual level, the game can suggest another trial after five more independent solves. The game never moves you up on its own. Stopping suggestions turns them off for that level until you restore them in Settings.
 
@@ -65,7 +65,7 @@ Place each guest, including the victim, once on the floor plan. Every row and ev
 <details>
 <summary><strong>Where can I practise a tricky deduction?</strong></summary>
 
-On Easy, start with the selected guest when **Next clue on Easy** is on. At first you get another lead after each placement. After three Easy wins without hints or checks, you get just the opening lead on daily cases, Practice and Minis 1–30, 41–50 and 61–70. Open the **Case menu** and tap **Find a lead** for another. A lead points to a guest and never places them or counts as a hint. To keep suggestions after every move, leave **Next clue on Easy** on and turn on **Guide every move** in Play settings.
+On Easy, start with the selected guest when **Next clue on Easy** is on. At first you get another lead after each placement. After three Easy wins without hints or checks, you get just the opening lead on daily cases, Practice and Minis 1–30, 41–50 and 61–70. After three Easy Mini wins without hints or checks, the same happens in those Minis alone. Open the **Case menu** and tap **Find a lead** for another. A lead points to a guest and never places them or counts as a hint. To keep suggestions after every move, leave **Next clue on Easy** on and turn on **Guide every move** in Play settings.
 
 You can place the victim last on Easy. Look for the unused row and column. On other levels, even if the victim gave no statement, check who could share their room as you go. A room where nobody can join them, or where two other guests must sit, cannot be the victim’s room.
 
@@ -95,7 +95,7 @@ To pick every guest yourself, switch off both **Next clue on Easy** and **Next g
 
 | Switch | Effect | Where it applies |
 | --- | --- | --- |
-| **Next clue on Easy** | Suggests a guest with one possible square. After three independent Easy wins, only the opening is automatic. | Easy daily cases, Practice and Minis 1–30, 41–50 and 61–70. |
+| **Next clue on Easy** | Suggests a guest with one possible square. After three independent Easy wins, only the opening is automatic. Three independent Easy Mini wins have this effect in Minis alone. | Easy daily cases, Practice and Minis 1–30, 41–50 and 61–70. |
 | **Guide every move** | Keeps the next useful clue selected after a placement, even after the third win. | Turn on Next clue on Easy first. A Mini with its own switch follows that switch. |
 | **Next guest** | Moves along the list after a placement when clue suggestions are off. | Includes Minis opened from the shelf. |
 | **Next clue for this Mini** | Looks for a guest with one possible square and takes priority over Next guest. | In the Case menu for Minis 31–40, 51–60 and 71–120. Resets on leaving the Mini. |
@@ -157,6 +157,8 @@ Once you name the right person on a correct plan, the finished case keeps the gu
 
 **Why didn’t my archive solve extend my streak?** Only the day’s own case earns credit for that date. A missed date stays open for practice. You can see completed days in Record.
 
+**Two squares have to be used, but you don’t know by whom?** Suppose you know which room the victim was in. Only B2 and D4 are playable there. Both must be used. Don’t cross either one out. If Jo has to be in column D, Jo takes D4.
+
 **A hint asks you to review a cross?** Tap **Show the first issue**, then **Review my crosses**. Lift a single cross or choose **Lift all**. Your pencil notes stay in place. Tap **Undo** if you want them back.
 
 <details>
@@ -203,13 +205,13 @@ In **Spot the lie**, open a suspect’s notebook page to mark **Statements I tru
 
 **Mini cases** are 140 short mysteries on 4 × 4 plans. The first six sets of twenty teach Easy skills, from sitting on furniture to following one guest’s clue to another. The seventh set, **Linked clues**, uses Medium rules. You may need to compare two statements before you can place anyone. Finishing any Mini counts towards chapters, even with help. Minis have no personal bests and never move you towards a harder daily level.
 
-Minis **1–30**, **41–50** and **61–70** follow **Next clue on Easy**. If the suggestions stop after the first move, you can ask for another under **Find a lead** in the **Case menu**. Your Mini results do not count towards the three Easy wins.
+Minis **1–30**, **41–50** and **61–70** follow **Next clue on Easy**. If the suggestions stop after the first move, you can ask for another under **Find a lead** in the **Case menu**. Three Easy Mini wins without hints or checks change these Minis to a single opening lead. Your Mini results never turn off guidance for a daily or practice case.
 
 In Minis **31–40**, **51–60** and **71–120**, you choose the first guest. For help choosing, switch on **Next clue for this Mini** in the **Case menu** (•••). This switch resets when you leave. In Minis **121–140**, use **All clues** to compare statements or ask for a hint. Your daily settings stay the same.
 
 **Before Mini 121** is an untimed warm-up. Open the list at the top of **Mini cases**, or choose **Before Mini 121** after solving Mini 120. Count a row, compare two guests, then work out who could share the victim’s room. Only the shown choices matter. The examples leave your score and daily board alone. **Open Mini 121** takes you to the first case with linked clues.
 
-**Medium on your own** is just under the guided lesson in **Mini cases**. Tap the list icon at the top right, then **Practise Medium** for a shortcut. Pick one of seven 5 × 5 plans. These are full Medium cases, ordered by deduction difficulty. A move here appears on the same board in Practice. Your usual level stays the same.
+**Medium on your own** is just under **Medium lesson** in **Mini cases**. The result after Mini 140 also has a **Try seven Medium cases** button. Tap the list icon at the top right, then **Practise Medium** for a shortcut. Pick one of seven 5 × 5 plans. These are full Medium cases, ordered by deduction difficulty. A move here appears on the same board in Practice. Your usual level stays the same.
 
 **The last two** gives you 20 short practice puzzles. Open **Games**, then **Mini cases**. Two guests are already seated. Use the third guest’s clue to find two possible squares. Choose one of the two squares. The game places the victim where the remaining row and column meet. Keep the choice that leaves the victim with just one companion, then name that person. The first ten problems outline both possibilities. Tap **Hide outlines for problems 1 to 10** to work without them. Use **Show outlines for problems 1 to 10** to restore them. From problem 11 you find the squares yourself, with **Show the two squares** available if you want help. A wrong choice shows you how the room count changes. Use the arrows or the problem menu to skip or replay. After solving a problem, you’ll see a first-try total below the plan if you’ve solved at least one on your first attempt. You can still finish after a mistake. Restarting or replaying a problem keeps the first result. Earlier versions did not record first attempts, so those solves stay unclassified. It never changes your daily level, streak or record.
 
@@ -307,6 +309,7 @@ In **Settings**, look under **On the plan**. Turn on **Confirm each move** for a
 **Using an earlier version?** Update in place to keep your local saves. Some controls have different names.
 
 - **Make my level** and **Set as daily** both mean **Use every day**.
+- In earlier versions, look for **Learn three Medium moves** or **Ready for Medium? Try a guided case**. On those versions, solving only Minis leaves the automatic suggestions on.
 - If **Guide every move** is missing, **Next clue on Easy** keeps offering leads throughout the case. Older builds show **Focus mode** under **During play**. If your in-app guide mentions shorter buttons on small screens, the shorter **Check all** button in Partners appears after you prove two lies, at any screen size. If you don’t see the practice button after Mini 120, open it from the list in **Mini cases**.
 - In draft recovery, **Keep current** means **Hide the other draft**. The other file stays on your device.
 - Older widgets may say **Today counted** for **Streak earned**.

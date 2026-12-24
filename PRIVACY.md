@@ -20,7 +20,7 @@ Choosing **Hide the other draft** (called **Keep current** in earlier versions) 
 
 ## Your choices
 
-If you choose **Share** on a solved floor plan, the game prepares a picture or text on your device. **Share without spoilers** in either theft game prepares the case number and a short success message. For a floor plan, you can leave out the time and streak. A result can include the title, illustration, case number, date, difficulty and use of help. A daily case card can include both the number and the date. The game never includes the solution or board. You choose the destination in the iOS share sheet. The receiving app or service handles the result under its own policy.
+If you choose **Share** on a solved floor plan, the game prepares a picture or text on your device. **Share without spoilers** in either theft game prepares the case number and a short success message. You can leave the time off a floor plan result. When a daily streak is available, you can leave that off too. A result can include the title, illustration, case number, date, difficulty and use of help. A daily case card can include both the number and the date. The game never includes the solution or board. You choose the destination in the iOS share sheet. The receiving app or service handles the result under its own policy.
 
 GitHub hosts this policy and the support guide. Visiting either page is optional and is covered by [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Your browser, email provider and any other sites you visit have their own privacy practices.
 
