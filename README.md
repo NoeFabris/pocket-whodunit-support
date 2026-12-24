@@ -65,7 +65,7 @@ Place each guest, including the victim, once on the floor plan. Every row and ev
 <details>
 <summary><strong>Where can I practise a tricky deduction?</strong></summary>
 
-On Easy, start with the selected guest when **Next clue on Easy** is on. At first you get another lead after each placement. After three Easy wins without hints or checks, daily and practice cases suggest just the first guest. Open the **Case menu** and tap **Find a lead** for another. A lead points to a guest and never places them or counts as a hint. To keep suggestions after every move, leave **Next clue on Easy** on and turn on **Guide every move** in Play settings.
+On Easy, start with the selected guest when **Next clue on Easy** is on. At first you get another lead after each placement. After three Easy wins without hints or checks, you get just the opening lead on daily cases, Practice and Minis 1–30, 41–50 and 61–70. Open the **Case menu** and tap **Find a lead** for another. A lead points to a guest and never places them or counts as a hint. To keep suggestions after every move, leave **Next clue on Easy** on and turn on **Guide every move** in Play settings.
 
 You can place the victim last on Easy. Look for the unused row and column. On other levels, even if the victim gave no statement, check who could share their room as you go. A room where nobody can join them, or where two other guests must sit, cannot be the victim’s room.
 
@@ -95,8 +95,8 @@ To pick every guest yourself, switch off both **Next clue on Easy** and **Next g
 
 | Switch | Effect | Where it applies |
 | --- | --- | --- |
-| **Next clue on Easy** | Suggests a guest with one possible square. After three independent Easy wins, only the opening is automatic in daily and practice cases. | Easy boards with automatic suggestions. |
-| **Guide every move** | Keeps the next useful clue selected after a placement, even after the third win. | Turn on Next clue on Easy first. Mini settings stay separate. |
+| **Next clue on Easy** | Suggests a guest with one possible square. After three independent Easy wins, only the opening is automatic. | Easy daily cases, Practice and Minis 1–30, 41–50 and 61–70. |
+| **Guide every move** | Keeps the next useful clue selected after a placement, even after the third win. | Turn on Next clue on Easy first. A Mini with its own switch follows that switch. |
 | **Next guest** | Moves along the list after a placement when clue suggestions are off. | Includes Minis opened from the shelf. |
 | **Next clue for this Mini** | Looks for a guest with one possible square and takes priority over Next guest. | In the Case menu for Minis 31–40, 51–60 and 71–120. Resets on leaving the Mini. |
 
@@ -203,9 +203,11 @@ In **Spot the lie**, open a suspect’s notebook page to mark **Statements I tru
 
 **Mini cases** are 140 short mysteries on 4 × 4 plans. The first six sets of twenty teach Easy skills, from sitting on furniture to following one guest’s clue to another. The seventh set, **Linked clues**, uses Medium rules. You may need to compare two statements before you can place anyone. Finishing any Mini counts towards chapters, even with help. Minis have no personal bests and never move you towards a harder daily level.
 
+Minis **1–30**, **41–50** and **61–70** follow **Next clue on Easy**. If the suggestions stop after the first move, you can ask for another under **Find a lead** in the **Case menu**. Your Mini results do not count towards the three Easy wins.
+
 In Minis **31–40**, **51–60** and **71–120**, you choose the first guest. For help choosing, switch on **Next clue for this Mini** in the **Case menu** (•••). This switch resets when you leave. In Minis **121–140**, use **All clues** to compare statements or ask for a hint. Your daily settings stay the same.
 
-**Before Mini 121** is an untimed warm-up. Open the list at the top of **Mini cases** to try three moves. Count a row, compare two guests, then work out who could share the victim’s room. Only the shown choices matter. The examples leave your score and daily board alone. **Open Mini 121** takes you to the first case with linked clues.
+**Before Mini 121** is an untimed warm-up. Open the list at the top of **Mini cases**, or choose **Before Mini 121** after solving Mini 120. Count a row, compare two guests, then work out who could share the victim’s room. Only the shown choices matter. The examples leave your score and daily board alone. **Open Mini 121** takes you to the first case with linked clues.
 
 **Medium on your own** is just under the guided lesson in **Mini cases**. Tap the list icon at the top right, then **Practise Medium** for a shortcut. Pick one of seven 5 × 5 plans. These are full Medium cases, ordered by deduction difficulty. A move here appears on the same board in Practice. Your usual level stays the same.
 
@@ -300,12 +302,12 @@ Open a solved floor plan and tap **Share**. Preview the illustrated case card an
 
 ## Comfortable play
 
-Turn on **Confirm each move** for a preview, **Simple pieces** for flat letters and high-contrast objects or **Focus mode** to hide the timer. Sound is optional and starts off. Adjust text size and VoiceOver in iOS Settings. Pinch to zoom. For larger buttons, tap **Square**, pick the row and column and check the square before you confirm. At accessibility text sizes, tap **Clue** for the full statement. **All clues** lets you read the complete list. If you scroll past your selected guest, use the button with their name to return to them.
+In **Settings**, look under **On the plan**. Turn on **Confirm each move** for a preview, **Simple pieces** for flat letters and high-contrast objects or **Focus mode** to hide the timer. Sound is optional and starts off. Adjust text size and VoiceOver in iOS Settings. Pinch to zoom. For larger buttons, tap **Square**, pick the row and column and check the square before you confirm. At accessibility text sizes, tap **Clue** for the full statement. **All clues** lets you read the complete list. If you scroll past your selected guest, use the button with their name to return to them.
 
 **Using an earlier version?** Update in place to keep your local saves. Some controls have different names.
 
 - **Make my level** and **Set as daily** both mean **Use every day**.
-- If **Guide every move** is missing, **Next clue on Easy** keeps offering leads throughout the case.
+- If **Guide every move** is missing, **Next clue on Easy** keeps offering leads throughout the case. Older builds show **Focus mode** under **During play**. If you don’t see the practice button after Mini 120, open it from the list in **Mini cases**.
 - In draft recovery, **Keep current** means **Hide the other draft**. The other file stays on your device.
 - Older widgets may say **Today counted** for **Streak earned**.
 
