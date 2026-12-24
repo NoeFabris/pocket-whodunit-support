@@ -1,6 +1,6 @@
 # Pocket Whodunit privacy policy
 
-Effective 22 December 2026. Updated 23 December 2026.
+Effective 22 December 2026. Updated 24 December 2026.
 
 Publisher Noè Fabris
 
@@ -16,7 +16,7 @@ The game stores settings, boards, notes, moves, save times, elapsed times, wheth
 
 The widget uses its own bundled list of titles and art. The app shares a small status summary with its own widget through storage on your device. This contains the date, chosen daily level, the number of guests placed, total guests, whether you started or finished that board, whether you earned today’s streak credit and the length of your streak. The widget receives no guest positions, answers or move history. The summary does not go to the developer or to a server. If you add the Lock Screen widget, someone looking at your phone may see your progress and streak while it is locked.
 
-Choosing **Keep current** hides the other draft from view. Its file stays on your device. Local progress stays on your device until you delete the app and its data. Offloading an app keeps its data. Device backups may retain copies under your Apple backup settings. There is no developer account or server profile to delete.
+Choosing **Hide the other draft** (called **Keep current** in earlier versions) removes the alternate draft from view. Its file stays on your device. Local progress stays on your device until you delete the app and its data. Offloading an app keeps its data. Device backups may retain copies under your Apple backup settings. There is no developer account or server profile to delete.
 
 ## Your choices
 
